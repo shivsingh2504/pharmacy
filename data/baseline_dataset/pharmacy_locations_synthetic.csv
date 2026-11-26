@@ -1,0 +1,17 @@
+pharmacy_id,state,city,store_type,synthetic_location
+PH001,Maharashtra,Mumbai,urban_high,True
+PH002,Maharashtra,Nagpur,tier2,True
+PH003,Karnataka,Bengaluru,urban_high,True
+PH004,Karnataka,Mysuru,tier2,True
+PH005,Delhi,New Delhi,urban_high,True
+PH006,Uttar Pradesh,Lucknow,tier2,True
+PH007,Tamil Nadu,Chennai,urban_high,True
+PH008,Tamil Nadu,Coimbatore,tier2,True
+PH009,West Bengal,Kolkata,urban_high,True
+PH010,West Bengal,Siliguri,tier2,True
+PH011,Gujarat,Ahmedabad,urban_high,True
+PH012,Gujarat,Rajkot,tier2,True
+PH013,Rajasthan,Jaipur,urban_high,True
+PH014,Rajasthan,Jodhpur,tier2,True
+PH015,Assam,Guwahati,urban_high,True
+PH016,Assam,Dibrugarh,tier2,True

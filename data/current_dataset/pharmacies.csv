@@ -1,0 +1,31 @@
+pharmacy_id,state,city,store_type,review_period_days
+PH001,Maharashtra,Mumbai,urban,1
+PH002,Maharashtra,Nagpur,tier2,2
+PH003,Karnataka,Bengaluru,urban,1
+PH004,Karnataka,Mysuru,tier2,2
+PH005,Delhi,New Delhi,urban,1
+PH006,Uttar Pradesh,Lucknow,tier2,2
+PH007,Tamil Nadu,Chennai,urban,1
+PH008,Tamil Nadu,Coimbatore,tier2,2
+PH009,West Bengal,Kolkata,urban,1
+PH010,West Bengal,Siliguri,tier2,2
+PH011,Gujarat,Ahmedabad,urban,1
+PH012,Gujarat,Rajkot,tier2,2
+PH013,Rajasthan,Jaipur,urban,1
+PH014,Rajasthan,Jodhpur,tier2,2
+PH015,Assam,Guwahati,urban,1
+PH016,Assam,Dibrugarh,tier2,2
+PH017,Kerala,Kochi,urban,1
+PH018,Kerala,Thrissur,tier2,2
+PH019,Bihar,Patna,urban,1
+PH020,Bihar,Gaya,rural,7
+PH021,Odisha,Bhubaneswar,urban,1
+PH022,Odisha,Koraput,rural,7
+PH023,Telangana,Hyderabad,urban,1
+PH024,Telangana,Warangal,tier2,2
+PH025,Punjab,Ludhiana,urban,1
+PH026,Punjab,Bathinda,tier2,2
+PH027,Madhya Pradesh,Indore,urban,1
+PH028,Madhya Pradesh,Mandla,rural,7
+PH029,Uttar Pradesh,Barabanki,rural,7
+PH030,Rajasthan,Barmer,rural,7

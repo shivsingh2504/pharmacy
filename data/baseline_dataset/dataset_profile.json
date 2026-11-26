@@ -1,0 +1,31 @@
+{
+  "synthetic": true,
+  "random_seed": 20261121,
+  "start_date": "2022-01-01",
+  "end_date": "2026-11-21",
+  "rows": 714400,
+  "pharmacies": 16,
+  "states": [
+    "Assam",
+    "Delhi",
+    "Gujarat",
+    "Karnataka",
+    "Maharashtra",
+    "Rajasthan",
+    "Tamil Nadu",
+    "Uttar Pradesh",
+    "West Bengal"
+  ],
+  "medicines": 25,
+  "stockout_today_rate": 0.00329,
+  "stockout_next_7d_rate_complete_rows": 0.01005,
+  "label_complete_rows": 711600,
+  "label_incomplete_final_days_rows": 2800,
+  "source_context": [
+    "India NLEM 2022",
+    "Jan Aushadhi public product catalogue",
+    "HMIS state/month medicine stock data through FY 2021-22",
+    "public PMBI sales reports through FY 2025-26"
+  ],
+  "warning": "All store-level pharmacy locations, daily quantities, demand, receipts, stock, lead times, costs and stockout labels are simulated. They are not observed pharmacy records."
+}

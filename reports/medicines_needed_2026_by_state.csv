@@ -1,0 +1,526 @@
+state,medicine,pharmacies,out_within_7d,at_risk_7d,reorder_now,units_to_order,demand_to_31_dec,max_prob_7d
+Assam,Ibuprofen 400 mg tablet,2,2,0,0,360,446.06,0.7
+Rajasthan,Telmisartan 40 mg tablet,3,2,0,0,1170,1177.82,0.36
+Punjab,Metronidazole 400 mg tablet,2,1,0,0,630,592.91,0.81
+West Bengal,Telmisartan 40 mg tablet,2,1,0,0,720,888.16,0.81
+Bihar,Amoxicillin 500 mg capsule,2,1,0,0,560,562.8,0.77
+Assam,Amoxicillin 500 mg capsule,2,1,0,0,490,535.4,0.77
+Kerala,Losartan 50 mg tablet,2,1,0,0,720,718.38,0.76
+Bihar,Losartan 50 mg tablet,2,1,0,0,720,707.8,0.75
+Odisha,Cefixime 200 mg tablet,2,1,0,0,300,338.27,0.73
+Assam,Cefixime 200 mg tablet,2,1,0,0,240,298.17,0.72
+Tamil Nadu,Amoxicillin + Clavulanic Acid 625 mg tablet,2,1,0,0,520,573.5,0.71
+Kerala,ORS WHO low-osmolarity sachet,2,1,0,0,800,850.44,0.68
+Assam,Paracetamol 650 mg tablet,2,1,0,0,1200,1352.53,0.66
+Assam,Atorvastatin 10 mg tablet,2,1,0,0,540,684.46,0.64
+Assam,Amlodipine 5 mg tablet,2,1,0,0,900,1051.81,0.63
+Delhi,Atorvastatin 10 mg tablet,1,1,0,0,360,422.49,0.62
+Assam,Pantoprazole 40 mg tablet,2,1,1,0,1400,1488.45,0.61
+Assam,Domperidone 10 mg tablet,2,1,0,0,600,585.02,0.57
+Kerala,Insulin human 100 IU/ml vial,2,1,0,0,175,179.36,0.55
+Uttar Pradesh,Salbutamol 100 mcg inhaler,2,1,0,0,135,143.73,0.54
+Kerala,Zinc sulphate 20 mg dispersible tablet,2,1,0,0,300,305.78,0.54
+Assam,Telmisartan 40 mg tablet,2,1,0,0,900,952.26,0.53
+Odisha,Metformin 500 mg SR tablet,2,1,0,0,720,766.25,0.52
+Odisha,Ibuprofen 400 mg tablet,2,1,0,0,540,492.37,0.49
+West Bengal,Amoxicillin 250 mg/5 ml oral suspension,2,1,0,0,225,241.21,0.48
+Gujarat,Amlodipine 5 mg tablet,2,1,0,0,810,997.15,0.48
+Assam,Glimepiride 1 mg tablet,2,1,0,0,540,588.69,0.46
+Odisha,Iron + Folic Acid 100 mg + 0.5 mg tablet,2,1,0,0,320,371.07,0.45
+Assam,Cetirizine 10 mg tablet,2,1,0,0,630,810.95,0.43
+Tamil Nadu,Cefixime 200 mg tablet,2,1,0,0,360,412.35,0.43
+Maharashtra,ORS WHO low-osmolarity sachet,2,1,0,0,700,718.66,0.41
+West Bengal,Paracetamol 650 mg tablet,2,1,0,0,1200,1551.85,0.41
+Telangana,Doxycycline 100 mg capsule,2,1,0,0,200,258.98,0.41
+Odisha,Albendazole 400 mg tablet,2,1,0,0,150,160.83,0.4
+Delhi,Glimepiride 1 mg tablet,1,1,0,0,360,357.83,0.39
+Maharashtra,Albendazole 400 mg tablet,2,1,0,0,250,279.96,0.38
+Punjab,Cefixime 200 mg tablet,2,1,0,0,480,545.64,0.37
+Uttar Pradesh,Amoxicillin 250 mg/5 ml oral suspension,2,1,0,0,135,135.16,0.33
+West Bengal,Glimepiride 1 mg tablet,2,1,0,0,720,712.02,0.33
+Rajasthan,Amoxicillin 250 mg/5 ml oral suspension,3,1,0,0,405,399.73,0.3
+Tamil Nadu,Salbutamol 100 mcg inhaler,2,1,0,0,135,188.48,0.28
+Assam,Azithromycin 500 mg tablet,2,1,0,0,180,258.74,0.27
+Karnataka,Telmisartan 40 mg tablet,2,1,0,0,1350,1382.99,0.26
+Gujarat,Glimepiride 1 mg tablet,2,0,1,0,450,493.21,0.25
+Maharashtra,Metronidazole 400 mg tablet,2,0,1,0,420,407.76,0.24
+Delhi,Pantoprazole 40 mg tablet,1,0,1,0,1100,1208.3,0.23
+Punjab,Atorvastatin 10 mg tablet,2,0,1,0,990,1007.34,0.21
+Odisha,Diclofenac 50 mg tablet,2,0,1,0,280,302.28,0.21
+Bihar,Pantoprazole 40 mg tablet,2,0,1,0,1300,1339.7,0.21
+Madhya Pradesh,Glimepiride 1 mg tablet,2,0,1,0,540,578.45,0.2
+Kerala,Amoxicillin + Clavulanic Acid 625 mg tablet,2,0,1,0,325,352.74,0.19
+Punjab,Salbutamol 100 mcg inhaler,2,0,1,0,495,515.68,0.19
+Punjab,Diclofenac 50 mg tablet,2,0,1,0,560,585.07,0.19
+Uttar Pradesh,Pantoprazole 40 mg tablet,2,0,1,0,800,967.41,0.19
+Gujarat,Amoxicillin 500 mg capsule,2,0,1,0,490,522.25,0.18
+Maharashtra,Levothyroxine 50 mcg tablet,2,0,1,0,1260,1161.44,0.17
+Gujarat,Azithromycin 500 mg tablet,2,0,1,0,360,446.16,0.17
+Odisha,Amlodipine 5 mg tablet,2,0,1,0,630,760.34,0.17
+Kerala,Telmisartan 40 mg tablet,2,0,1,0,1170,1074.27,0.17
+Rajasthan,Azithromycin 500 mg tablet,3,0,1,0,480,471.18,0.17
+Assam,Metformin 500 mg SR tablet,2,0,1,0,900,953.86,0.17
+Odisha,Amoxicillin + Clavulanic Acid 625 mg tablet,2,0,1,0,325,302.9,0.16
+Kerala,Amoxicillin 250 mg/5 ml oral suspension,2,0,1,0,180,192.06,0.16
+Rajasthan,Levothyroxine 50 mcg tablet,3,0,1,0,900,957.33,0.16
+Rajasthan,Salbutamol 100 mcg inhaler,3,0,1,0,360,369.58,0.16
+Punjab,Telmisartan 40 mg tablet,2,0,1,0,1260,1390.84,0.15
+Maharashtra,Metformin 500 mg tablet,2,0,1,0,1700,1774.6,0.15
+Delhi,Amoxicillin 250 mg/5 ml oral suspension,1,0,1,0,90,120.65,0.15
+Assam,Iron + Folic Acid 100 mg + 0.5 mg tablet,2,0,1,0,640,702.4,0.15
+Delhi,Paracetamol 650 mg tablet,1,0,1,0,960,1079.89,0.14
+Delhi,Albendazole 400 mg tablet,1,0,1,0,100,133.47,0.14
+Telangana,Telmisartan 40 mg tablet,2,0,2,0,1170,1353.19,0.14
+Delhi,Azithromycin 500 mg tablet,1,0,1,0,420,418.27,0.14
+Punjab,Pantoprazole 40 mg tablet,2,0,1,0,1400,1564.53,0.13
+Delhi,Insulin human 100 IU/ml vial,1,0,1,0,70,69.22,0.13
+Karnataka,Metformin 500 mg SR tablet,2,0,1,0,1170,1111.01,0.13
+Tamil Nadu,Azithromycin 500 mg tablet,2,0,1,0,300,327.86,0.13
+Maharashtra,Paracetamol 650 mg tablet,2,0,1,0,2280,2554.62,0.13
+Tamil Nadu,Domperidone 10 mg tablet,2,0,0,0,525,678.31,0.12
+Tamil Nadu,Budesonide + Formoterol 200/6 mcg inhaler,2,0,0,0,200,214.86,0.12
+Rajasthan,Atorvastatin 10 mg tablet,3,0,0,0,990,1002.36,0.12
+Uttar Pradesh,Cefixime 200 mg tablet,2,0,0,0,240,190.2,0.12
+West Bengal,Diclofenac 50 mg tablet,2,0,0,0,560,514.89,0.12
+West Bengal,Domperidone 10 mg tablet,2,0,0,0,675,688.95,0.12
+Odisha,Telmisartan 40 mg tablet,2,0,0,0,450,576.48,0.12
+Uttar Pradesh,Metformin 500 mg tablet,2,0,0,0,900,840.02,0.12
+West Bengal,Cetirizine 10 mg tablet,2,0,0,0,1350,1348.08,0.11
+West Bengal,Amlodipine 5 mg tablet,2,0,0,0,1080,1107.38,0.11
+Madhya Pradesh,Paracetamol 500 mg tablet,2,0,0,0,1800,2026.12,0.11
+Maharashtra,Telmisartan 40 mg tablet,2,0,0,0,1080,1352.58,0.11
+Maharashtra,Amoxicillin 250 mg/5 ml oral suspension,2,0,0,0,225,270.37,0.11
+West Bengal,Amoxicillin 500 mg capsule,2,0,0,0,630,606.0,0.11
+Telangana,Ibuprofen 400 mg tablet,2,0,0,0,540,579.05,0.11
+Rajasthan,Paracetamol 650 mg tablet,3,0,0,0,1800,2053.6,0.11
+Telangana,Levothyroxine 50 mcg tablet,2,0,0,0,720,808.21,0.1
+Rajasthan,Vitamin D3 60000 IU capsule,3,0,0,0,420,402.32,0.1
+Delhi,Budesonide + Formoterol 200/6 mcg inhaler,1,0,0,0,160,182.57,0.1
+Tamil Nadu,Glimepiride 1 mg tablet,2,0,0,0,720,845.25,0.1
+Punjab,Insulin human 100 IU/ml vial,2,0,0,0,175,166.48,0.1
+West Bengal,Ondansetron 4 mg tablet,2,0,0,0,240,271.46,0.1
+Telangana,Cetirizine 10 mg tablet,2,0,0,0,900,896.11,0.1
+West Bengal,Metformin 500 mg tablet,2,0,0,0,1600,1642.0,0.1
+Rajasthan,Metformin 500 mg tablet,3,0,0,0,1900,1914.86,0.1
+Assam,ORS WHO low-osmolarity sachet,2,0,0,0,600,672.78,0.1
+Rajasthan,Paracetamol 500 mg tablet,3,0,0,0,2880,2859.51,0.1
+Bihar,Levothyroxine 50 mcg tablet,2,0,0,0,630,698.12,0.09
+Gujarat,Albendazole 400 mg tablet,2,0,0,0,200,259.71,0.09
+Telangana,Diclofenac 50 mg tablet,2,0,0,0,560,517.95,0.09
+Maharashtra,Azithromycin 500 mg tablet,2,0,0,0,300,336.89,0.09
+Assam,Diclofenac 50 mg tablet,2,0,0,0,490,504.71,0.09
+Maharashtra,Pantoprazole 40 mg tablet,2,0,0,0,1300,1451.36,0.09
+Punjab,Metformin 500 mg tablet,2,0,0,0,1900,2107.36,0.09
+Gujarat,Vitamin D3 60000 IU capsule,2,0,0,0,360,370.26,0.09
+Delhi,Salbutamol 100 mcg inhaler,1,0,0,0,180,194.88,0.09
+Odisha,Azithromycin 500 mg tablet,2,0,0,0,240,281.15,0.08
+Gujarat,Metformin 500 mg tablet,2,0,0,0,1600,1682.75,0.08
+Maharashtra,Amoxicillin 500 mg capsule,2,0,0,0,700,669.51,0.08
+Rajasthan,Amoxicillin 500 mg capsule,3,0,0,0,770,793.55,0.08
+West Bengal,ORS WHO low-osmolarity sachet,2,0,0,0,600,568.04,0.08
+Kerala,Doxycycline 100 mg capsule,2,0,0,0,200,229.9,0.08
+Punjab,Amoxicillin + Clavulanic Acid 625 mg tablet,2,0,0,0,715,793.19,0.08
+West Bengal,Budesonide + Formoterol 200/6 mcg inhaler,2,0,0,0,160,132.83,0.08
+Assam,Amoxicillin + Clavulanic Acid 625 mg tablet,2,0,0,0,390,395.15,0.08
+Delhi,Levothyroxine 50 mcg tablet,1,0,0,0,540,660.94,0.08
+Maharashtra,Montelukast 10 mg tablet,2,0,0,0,480,503.64,0.08
+Gujarat,Montelukast 10 mg tablet,2,0,0,0,420,441.0,0.08
+Uttar Pradesh,Paracetamol 650 mg tablet,2,0,0,0,1200,1410.65,0.08
+Gujarat,Paracetamol 500 mg tablet,2,0,0,0,1800,1940.11,0.08
+Maharashtra,Vitamin D3 60000 IU capsule,2,0,0,0,540,610.55,0.08
+Assam,Ciprofloxacin 500 mg tablet,2,0,0,0,240,297.73,0.08
+Telangana,Iron + Folic Acid 100 mg + 0.5 mg tablet,2,0,0,0,720,776.01,0.07
+Assam,Doxycycline 100 mg capsule,2,0,0,0,200,214.66,0.07
+Rajasthan,Montelukast 10 mg tablet,3,0,0,0,360,387.77,0.07
+Kerala,Iron + Folic Acid 100 mg + 0.5 mg tablet,2,0,0,0,720,782.11,0.07
+Karnataka,Metformin 500 mg tablet,2,0,0,0,1300,1510.32,0.07
+Rajasthan,Metformin 500 mg SR tablet,3,0,0,0,990,990.89,0.07
+Delhi,Amlodipine 5 mg tablet,1,0,0,0,450,510.16,0.07
+Telangana,Domperidone 10 mg tablet,2,0,0,0,525,526.19,0.07
+Assam,Budesonide + Formoterol 200/6 mcg inhaler,2,0,0,0,160,160.84,0.07
+Gujarat,Cefixime 200 mg tablet,2,0,0,0,240,298.52,0.07
+Bihar,Diclofenac 50 mg tablet,2,0,0,0,490,503.21,0.07
+Kerala,Atorvastatin 10 mg tablet,2,0,0,0,810,864.65,0.07
+Delhi,Amoxicillin + Clavulanic Acid 625 mg tablet,1,0,0,0,325,349.65,0.07
+Telangana,Azithromycin 500 mg tablet,2,0,0,0,360,365.8,0.07
+Odisha,Insulin human 100 IU/ml vial,2,0,0,0,140,125.13,0.06
+West Bengal,Doxycycline 100 mg capsule,2,0,0,0,250,242.09,0.06
+Maharashtra,Amoxicillin + Clavulanic Acid 625 mg tablet,2,0,0,0,455,511.97,0.06
+Madhya Pradesh,Levothyroxine 50 mcg tablet,2,0,0,0,720,735.17,0.06
+Odisha,Atorvastatin 10 mg tablet,2,0,0,0,540,598.48,0.06
+Telangana,Amoxicillin + Clavulanic Acid 625 mg tablet,2,0,0,0,390,429.95,0.06
+Uttar Pradesh,Atorvastatin 10 mg tablet,2,0,0,0,450,585.46,0.06
+Odisha,Metformin 500 mg tablet,2,0,0,0,1200,1378.81,0.06
+West Bengal,Levothyroxine 50 mcg tablet,2,0,0,0,720,658.46,0.06
+Kerala,Amlodipine 5 mg tablet,2,0,0,0,1440,1371.95,0.06
+Gujarat,Losartan 50 mg tablet,2,0,0,0,540,579.38,0.06
+Tamil Nadu,Zinc sulphate 20 mg dispersible tablet,2,0,0,0,480,497.85,0.06
+Karnataka,Amlodipine 5 mg tablet,2,0,0,0,900,949.42,0.06
+Kerala,Ibuprofen 400 mg tablet,2,0,0,0,720,764.44,0.06
+Kerala,Cetirizine 10 mg tablet,2,0,0,0,900,906.08,0.06
+Bihar,Glimepiride 1 mg tablet,2,0,0,0,450,508.67,0.06
+Kerala,Paracetamol 650 mg tablet,2,0,0,0,1440,1586.78,0.06
+Punjab,Metformin 500 mg SR tablet,2,0,0,0,1620,1740.92,0.05
+Gujarat,Iron + Folic Acid 100 mg + 0.5 mg tablet,2,0,0,0,560,633.11,0.05
+West Bengal,Chloroquine 250 mg tablet,2,0,0,0,120,133.21,0.05
+Punjab,Doxycycline 100 mg capsule,2,0,0,0,250,302.93,0.05
+Kerala,Pantoprazole 40 mg tablet,2,0,0,0,1100,1217.99,0.05
+Karnataka,Budesonide + Formoterol 200/6 mcg inhaler,2,0,0,0,160,163.84,0.05
+Bihar,Telmisartan 40 mg tablet,2,0,0,0,900,1117.46,0.05
+Rajasthan,Ibuprofen 400 mg tablet,3,0,0,0,900,961.88,0.05
+Kerala,Metformin 500 mg SR tablet,2,0,0,0,900,995.18,0.05
+Maharashtra,Metformin 500 mg SR tablet,2,0,0,0,1080,1223.55,0.05
+Madhya Pradesh,Ondansetron 4 mg tablet,2,0,0,0,300,225.13,0.05
+Maharashtra,Cetirizine 10 mg tablet,2,0,0,0,900,950.21,0.05
+West Bengal,Amoxicillin + Clavulanic Acid 625 mg tablet,2,0,0,0,520,532.93,0.05
+Punjab,Losartan 50 mg tablet,2,0,0,0,720,894.23,0.05
+Gujarat,Atorvastatin 10 mg tablet,2,0,0,0,990,989.94,0.05
+Uttar Pradesh,Glimepiride 1 mg tablet,2,0,0,0,360,472.46,0.05
+Punjab,Domperidone 10 mg tablet,2,0,0,0,600,607.94,0.05
+Tamil Nadu,Paracetamol 500 mg tablet,2,0,0,0,3120,3142.33,0.05
+Punjab,Paracetamol 650 mg tablet,2,0,0,0,3000,3016.42,0.05
+Odisha,Amoxicillin 500 mg capsule,2,0,0,0,350,428.35,0.05
+Uttar Pradesh,Montelukast 10 mg tablet,2,0,0,0,360,395.87,0.05
+Bihar,Zinc sulphate 20 mg dispersible tablet,2,0,0,0,240,257.33,0.05
+Delhi,Metformin 500 mg tablet,1,0,0,0,900,1087.88,0.05
+Karnataka,Pantoprazole 40 mg tablet,2,0,0,0,1100,1048.13,0.04
+Madhya Pradesh,Metformin 500 mg SR tablet,2,0,0,0,720,860.55,0.04
+Maharashtra,Domperidone 10 mg tablet,2,0,0,0,375,424.3,0.04
+Gujarat,Ibuprofen 400 mg tablet,2,0,0,0,720,665.25,0.04
+Rajasthan,Losartan 50 mg tablet,3,0,0,0,720,769.77,0.04
+Telangana,Zinc sulphate 20 mg dispersible tablet,2,0,0,0,420,431.07,0.04
+Bihar,Cetirizine 10 mg tablet,2,0,0,0,990,992.11,0.04
+West Bengal,Atorvastatin 10 mg tablet,2,0,0,0,990,1128.93,0.04
+Punjab,Cetirizine 10 mg tablet,2,0,0,0,1170,1296.03,0.04
+Karnataka,ORS WHO low-osmolarity sachet,2,0,0,0,700,685.36,0.04
+Uttar Pradesh,Zinc sulphate 20 mg dispersible tablet,2,0,0,0,120,199.15,0.04
+Tamil Nadu,Ondansetron 4 mg tablet,2,0,0,0,540,485.35,0.04
+Telangana,Amoxicillin 500 mg capsule,2,0,0,0,560,605.35,0.04
+Bihar,Metformin 500 mg tablet,2,0,0,0,1600,1723.85,0.04
+West Bengal,Cefixime 200 mg tablet,2,0,0,0,300,329.02,0.04
+Madhya Pradesh,Ciprofloxacin 500 mg tablet,2,0,0,0,180,269.06,0.04
+Bihar,Doxycycline 100 mg capsule,2,0,0,0,200,261.58,0.04
+Bihar,Ibuprofen 400 mg tablet,2,0,0,0,810,757.86,0.04
+Bihar,Atorvastatin 10 mg tablet,2,0,0,0,630,740.55,0.04
+Telangana,Budesonide + Formoterol 200/6 mcg inhaler,2,0,0,0,120,169.73,0.04
+Tamil Nadu,Vitamin D3 60000 IU capsule,2,0,0,0,360,328.15,0.03
+Madhya Pradesh,Montelukast 10 mg tablet,2,0,0,0,540,576.23,0.03
+Telangana,Pantoprazole 40 mg tablet,2,0,0,0,1400,1434.15,0.03
+Assam,Ondansetron 4 mg tablet,2,0,0,0,300,326.47,0.03
+Bihar,ORS WHO low-osmolarity sachet,2,0,0,0,500,468.61,0.03
+Punjab,Montelukast 10 mg tablet,2,0,0,0,780,790.15,0.03
+Telangana,Chloroquine 250 mg tablet,2,0,0,0,120,122.59,0.03
+Madhya Pradesh,Ibuprofen 400 mg tablet,2,0,0,0,540,490.52,0.03
+Rajasthan,Amlodipine 5 mg tablet,3,0,0,0,1440,1464.61,0.03
+Gujarat,Cetirizine 10 mg tablet,2,0,0,0,1080,1163.36,0.03
+Delhi,Artemether + Lumefantrine 80/480 mg tablet,1,0,0,0,30,57.12,0.03
+Delhi,Cefixime 200 mg tablet,1,0,0,0,180,229.25,0.03
+Odisha,Montelukast 10 mg tablet,2,0,0,0,300,326.55,0.03
+Karnataka,Losartan 50 mg tablet,2,0,0,0,900,923.4,0.03
+Gujarat,Diclofenac 50 mg tablet,2,0,0,0,420,454.22,0.03
+Gujarat,Metronidazole 400 mg tablet,2,0,0,0,420,356.7,0.03
+Odisha,Pantoprazole 40 mg tablet,2,0,0,0,700,764.51,0.03
+Gujarat,Amoxicillin 250 mg/5 ml oral suspension,2,0,0,0,270,250.03,0.03
+Madhya Pradesh,Iron + Folic Acid 100 mg + 0.5 mg tablet,2,0,0,0,480,421.35,0.03
+Delhi,Ciprofloxacin 500 mg tablet,1,0,0,0,120,132.41,0.03
+Madhya Pradesh,Albendazole 400 mg tablet,2,0,0,0,200,191.11,0.03
+Uttar Pradesh,Cetirizine 10 mg tablet,2,0,0,0,630,684.15,0.03
+Madhya Pradesh,ORS WHO low-osmolarity sachet,2,0,0,0,400,347.12,0.03
+Odisha,Levothyroxine 50 mcg tablet,2,0,0,0,450,497.77,0.03
+Karnataka,Doxycycline 100 mg capsule,2,0,0,0,150,196.12,0.03
+Bihar,Ciprofloxacin 500 mg tablet,2,0,0,0,300,352.2,0.03
+Karnataka,Zinc sulphate 20 mg dispersible tablet,2,0,0,0,240,252.46,0.03
+Bihar,Domperidone 10 mg tablet,2,0,0,0,600,548.99,0.03
+West Bengal,Ciprofloxacin 500 mg tablet,2,0,0,0,300,315.57,0.03
+West Bengal,Azithromycin 500 mg tablet,2,0,0,0,540,524.32,0.03
+Kerala,Cefixime 200 mg tablet,2,0,0,0,300,306.33,0.03
+Assam,Vitamin D3 60000 IU capsule,2,0,0,0,420,436.67,0.03
+Assam,Artemether + Lumefantrine 80/480 mg tablet,2,0,0,0,60,84.58,0.02
+Karnataka,Cetirizine 10 mg tablet,2,0,0,0,810,920.46,0.02
+Assam,Metronidazole 400 mg tablet,2,0,0,0,350,307.87,0.02
+Rajasthan,Pantoprazole 40 mg tablet,3,0,0,0,1400,1459.29,0.02
+Tamil Nadu,Ciprofloxacin 500 mg tablet,2,0,0,0,480,449.69,0.02
+Bihar,Ondansetron 4 mg tablet,2,0,0,0,480,469.41,0.02
+Gujarat,Insulin human 100 IU/ml vial,2,0,0,0,175,178.57,0.02
+Punjab,Glimepiride 1 mg tablet,2,0,0,0,720,704.79,0.02
+Kerala,Ciprofloxacin 500 mg tablet,2,0,0,0,360,317.0,0.02
+Karnataka,Amoxicillin 250 mg/5 ml oral suspension,2,0,0,0,270,277.31,0.02
+Delhi,Domperidone 10 mg tablet,1,0,0,0,450,414.87,0.02
+Punjab,Ibuprofen 400 mg tablet,2,0,0,0,630,629.28,0.02
+Karnataka,Diclofenac 50 mg tablet,2,0,0,0,490,478.95,0.02
+West Bengal,Zinc sulphate 20 mg dispersible tablet,2,0,0,0,420,385.31,0.02
+Kerala,Albendazole 400 mg tablet,2,0,0,0,150,217.14,0.02
+Bihar,Salbutamol 100 mcg inhaler,2,0,0,0,315,299.28,0.02
+Tamil Nadu,Insulin human 100 IU/ml vial,2,0,0,0,140,166.97,0.02
+Rajasthan,Zinc sulphate 20 mg dispersible tablet,3,0,0,0,360,343.72,0.02
+Madhya Pradesh,Metformin 500 mg tablet,2,0,0,0,1300,1389.71,0.02
+Telangana,Atorvastatin 10 mg tablet,2,0,0,0,990,1003.63,0.02
+Punjab,Levothyroxine 50 mcg tablet,2,0,0,0,1080,1056.8,0.02
+Gujarat,Amoxicillin + Clavulanic Acid 625 mg tablet,2,0,0,0,455,438.76,0.02
+Uttar Pradesh,Iron + Folic Acid 100 mg + 0.5 mg tablet,2,0,0,0,400,395.8,0.02
+Delhi,Zinc sulphate 20 mg dispersible tablet,1,0,0,0,180,216.54,0.02
+Odisha,Chloroquine 250 mg tablet,2,0,0,0,80,106.28,0.02
+Bihar,Cefixime 200 mg tablet,2,0,0,0,360,400.62,0.02
+Tamil Nadu,Losartan 50 mg tablet,2,0,0,0,630,644.65,0.02
+West Bengal,Albendazole 400 mg tablet,2,0,0,0,300,264.14,0.02
+Bihar,Artemether + Lumefantrine 80/480 mg tablet,2,0,0,0,60,123.85,0.02
+Kerala,Artemether + Lumefantrine 80/480 mg tablet,2,0,0,0,90,118.32,0.02
+Maharashtra,Iron + Folic Acid 100 mg + 0.5 mg tablet,2,0,0,0,480,417.77,0.02
+Karnataka,Atorvastatin 10 mg tablet,2,0,0,0,810,847.97,0.02
+Karnataka,Vitamin D3 60000 IU capsule,2,0,0,0,420,369.4,0.02
+Gujarat,Artemether + Lumefantrine 80/480 mg tablet,2,0,0,0,60,76.01,0.02
+Odisha,Ciprofloxacin 500 mg tablet,2,0,0,0,180,159.57,0.02
+Delhi,ORS WHO low-osmolarity sachet,1,0,0,0,500,563.73,0.02
+Gujarat,Pantoprazole 40 mg tablet,2,0,0,0,1600,1562.78,0.02
+Odisha,Ondansetron 4 mg tablet,2,0,0,0,360,304.39,0.02
+Assam,Chloroquine 250 mg tablet,2,0,0,0,40,113.9,0.02
+Uttar Pradesh,Amoxicillin 500 mg capsule,2,0,0,0,420,343.47,0.02
+Telangana,Albendazole 400 mg tablet,2,0,0,0,250,223.13,0.02
+Maharashtra,Atorvastatin 10 mg tablet,2,0,0,0,810,929.21,0.02
+Karnataka,Artemether + Lumefantrine 80/480 mg tablet,2,0,0,0,60,85.66,0.01
+Gujarat,Salbutamol 100 mcg inhaler,2,0,0,0,270,255.15,0.01
+Uttar Pradesh,Losartan 50 mg tablet,2,0,0,0,450,516.71,0.01
+Kerala,Domperidone 10 mg tablet,2,0,0,0,750,728.11,0.01
+Karnataka,Albendazole 400 mg tablet,2,0,0,0,200,189.26,0.01
+West Bengal,Insulin human 100 IU/ml vial,2,0,0,0,175,166.42,0.01
+Gujarat,Chloroquine 250 mg tablet,2,0,0,0,160,155.18,0.01
+Madhya Pradesh,Doxycycline 100 mg capsule,2,0,0,0,250,226.95,0.01
+Telangana,Montelukast 10 mg tablet,2,0,0,0,540,494.65,0.01
+Uttar Pradesh,Metformin 500 mg SR tablet,2,0,0,0,810,725.3,0.01
+Assam,Paracetamol 500 mg tablet,2,0,0,0,2160,2191.07,0.01
+Odisha,Doxycycline 100 mg capsule,2,0,0,0,150,195.05,0.01
+Punjab,Vitamin D3 60000 IU capsule,2,0,0,0,420,494.77,0.01
+Delhi,Paracetamol 500 mg tablet,1,0,0,0,1440,1449.73,0.01
+Karnataka,Montelukast 10 mg tablet,2,0,0,0,360,440.54,0.01
+Telangana,Artemether + Lumefantrine 80/480 mg tablet,2,0,0,0,90,105.9,0.01
+Punjab,Azithromycin 500 mg tablet,2,0,0,0,540,516.33,0.01
+Tamil Nadu,Metronidazole 400 mg tablet,2,0,0,0,630,578.08,0.01
+Kerala,Metronidazole 400 mg tablet,2,0,0,0,350,386.13,0.01
+Punjab,Artemether + Lumefantrine 80/480 mg tablet,2,0,0,0,120,103.96,0.01
+Karnataka,Azithromycin 500 mg tablet,2,0,0,0,300,381.05,0.01
+Madhya Pradesh,Budesonide + Formoterol 200/6 mcg inhaler,2,0,0,0,240,223.59,0.01
+Rajasthan,Iron + Folic Acid 100 mg + 0.5 mg tablet,3,0,0,0,640,567.43,0.01
+Rajasthan,Ondansetron 4 mg tablet,3,0,0,0,420,429.12,0.01
+West Bengal,Ibuprofen 400 mg tablet,2,0,0,0,540,563.27,0.01
+West Bengal,Paracetamol 500 mg tablet,2,0,0,0,2160,2302.7,0.01
+Punjab,Albendazole 400 mg tablet,2,0,0,0,250,242.05,0.01
+Rajasthan,Amoxicillin + Clavulanic Acid 625 mg tablet,3,0,0,0,585,520.98,0.01
+Tamil Nadu,Atorvastatin 10 mg tablet,2,0,0,0,1080,987.09,0.01
+Rajasthan,Diclofenac 50 mg tablet,3,0,0,0,560,561.06,0.01
+Madhya Pradesh,Amoxicillin + Clavulanic Acid 625 mg tablet,2,0,0,0,585,562.24,0.01
+Assam,Albendazole 400 mg tablet,2,0,0,0,300,277.24,0.01
+Maharashtra,Losartan 50 mg tablet,2,0,0,0,630,527.75,0.01
+Karnataka,Ibuprofen 400 mg tablet,2,0,0,0,540,605.82,0.01
+Telangana,Metronidazole 400 mg tablet,2,0,0,0,490,514.87,0.01
+Madhya Pradesh,Azithromycin 500 mg tablet,2,0,0,0,360,368.82,0.01
+Odisha,Paracetamol 500 mg tablet,2,0,0,0,1200,1286.07,0.01
+Uttar Pradesh,Amlodipine 5 mg tablet,2,0,0,0,540,658.16,0.01
+Bihar,Montelukast 10 mg tablet,2,0,0,0,780,729.58,0.01
+Telangana,Ciprofloxacin 500 mg tablet,2,0,0,0,420,436.42,0.01
+Tamil Nadu,Albendazole 400 mg tablet,2,0,0,0,250,239.13,0.01
+Kerala,Diclofenac 50 mg tablet,2,0,0,0,490,455.7,0.01
+Tamil Nadu,Metformin 500 mg tablet,2,0,0,0,1800,1857.26,0.01
+Kerala,Salbutamol 100 mcg inhaler,2,0,0,0,180,196.2,0.01
+Odisha,Artemether + Lumefantrine 80/480 mg tablet,2,0,0,0,60,77.76,0.01
+Tamil Nadu,Amoxicillin 500 mg capsule,2,0,0,0,630,557.95,0.01
+Telangana,Insulin human 100 IU/ml vial,2,0,0,0,140,152.67,0.01
+Bihar,Azithromycin 500 mg tablet,2,0,0,0,360,352.32,0.01
+Maharashtra,Budesonide + Formoterol 200/6 mcg inhaler,2,0,0,0,160,174.44,0.01
+Maharashtra,Salbutamol 100 mcg inhaler,2,0,0,0,225,230.51,0.01
+West Bengal,Artemether + Lumefantrine 80/480 mg tablet,2,0,0,0,90,90.54,0.01
+Madhya Pradesh,Domperidone 10 mg tablet,2,0,0,0,675,636.18,0.01
+Madhya Pradesh,Chloroquine 250 mg tablet,2,0,0,0,80,133.06,0.01
+Bihar,Paracetamol 500 mg tablet,2,0,0,0,2280,2511.48,0.01
+Karnataka,Levothyroxine 50 mcg tablet,2,0,0,0,630,597.26,0.01
+Kerala,Metformin 500 mg tablet,2,0,0,0,1600,1658.67,0.01
+Uttar Pradesh,Diclofenac 50 mg tablet,2,0,0,0,490,419.03,0.01
+Delhi,Ibuprofen 400 mg tablet,1,0,0,0,720,692.27,0.01
+Tamil Nadu,Chloroquine 250 mg tablet,2,0,0,0,120,124.99,0.0
+Tamil Nadu,Telmisartan 40 mg tablet,2,0,0,0,990,956.48,0.0
+Madhya Pradesh,Vitamin D3 60000 IU capsule,2,0,0,0,300,304.42,0.0
+Karnataka,Insulin human 100 IU/ml vial,2,0,0,0,105,123.63,0.0
+Kerala,Amoxicillin 500 mg capsule,2,0,0,0,560,522.92,0.0
+Telangana,Paracetamol 500 mg tablet,2,0,0,0,2280,2313.07,0.0
+Tamil Nadu,Amoxicillin 250 mg/5 ml oral suspension,2,0,0,0,270,261.58,0.0
+Telangana,Paracetamol 650 mg tablet,2,0,0,0,2040,2161.53,0.0
+Delhi,Iron + Folic Acid 100 mg + 0.5 mg tablet,1,0,0,0,320,307.98,0.0
+Tamil Nadu,Amlodipine 5 mg tablet,2,0,0,0,900,955.87,0.0
+Odisha,Cetirizine 10 mg tablet,2,0,0,0,540,627.08,0.0
+Odisha,Metronidazole 400 mg tablet,2,0,0,0,350,266.75,0.0
+Punjab,ORS WHO low-osmolarity sachet,2,0,0,0,600,609.6,0.0
+Madhya Pradesh,Diclofenac 50 mg tablet,2,0,0,0,420,450.0,0.0
+West Bengal,Metformin 500 mg SR tablet,2,0,0,0,900,964.29,0.0
+Karnataka,Salbutamol 100 mcg inhaler,2,0,0,0,180,182.57,0.0
+Madhya Pradesh,Zinc sulphate 20 mg dispersible tablet,2,0,0,0,240,293.19,0.0
+Odisha,Vitamin D3 60000 IU capsule,2,0,0,0,360,349.91,0.0
+Karnataka,Chloroquine 250 mg tablet,2,0,0,0,120,125.51,0.0
+Madhya Pradesh,Cefixime 200 mg tablet,2,0,0,0,240,252.05,0.0
+Rajasthan,Artemether + Lumefantrine 80/480 mg tablet,3,0,0,0,90,90.54,0.0
+Kerala,Levothyroxine 50 mcg tablet,2,0,0,0,900,920.17,0.0
+Tamil Nadu,ORS WHO low-osmolarity sachet,2,0,0,0,900,938.4,0.0
+Uttar Pradesh,Albendazole 400 mg tablet,2,0,0,0,100,115.24,0.0
+Punjab,Paracetamol 500 mg tablet,2,0,0,0,2040,2382.76,0.0
+Uttar Pradesh,Ibuprofen 400 mg tablet,2,0,0,0,450,415.95,0.0
+Rajasthan,Domperidone 10 mg tablet,3,0,0,0,600,639.81,0.0
+Maharashtra,Insulin human 100 IU/ml vial,2,0,0,0,245,239.75,0.0
+Tamil Nadu,Ibuprofen 400 mg tablet,2,0,0,0,900,809.57,0.0
+Punjab,Amoxicillin 250 mg/5 ml oral suspension,2,0,0,0,450,448.5,0.0
+Karnataka,Cefixime 200 mg tablet,2,0,0,0,300,288.92,0.0
+Gujarat,Paracetamol 650 mg tablet,2,0,0,0,1440,1659.6,0.0
+Madhya Pradesh,Amlodipine 5 mg tablet,2,0,0,0,1530,1521.55,0.0
+Rajasthan,Cetirizine 10 mg tablet,3,0,0,0,990,985.57,0.0
+Assam,Losartan 50 mg tablet,2,0,0,0,540,570.91,0.0
+Maharashtra,Diclofenac 50 mg tablet,2,0,0,0,490,506.23,0.0
+Delhi,Ondansetron 4 mg tablet,1,0,0,0,360,342.06,0.0
+Assam,Zinc sulphate 20 mg dispersible tablet,2,0,0,0,300,278.39,0.0
+Punjab,Ciprofloxacin 500 mg tablet,2,0,0,0,480,458.83,0.0
+Telangana,Losartan 50 mg tablet,2,0,0,0,720,719.49,0.0
+Karnataka,Glimepiride 1 mg tablet,2,0,0,0,720,773.23,0.0
+Bihar,Chloroquine 250 mg tablet,2,0,0,0,120,133.82,0.0
+Kerala,Vitamin D3 60000 IU capsule,2,0,0,0,600,552.14,0.0
+Uttar Pradesh,Doxycycline 100 mg capsule,2,0,0,0,200,201.56,0.0
+Odisha,Domperidone 10 mg tablet,2,0,0,0,300,349.41,0.0
+Maharashtra,Amlodipine 5 mg tablet,2,0,0,0,1170,1245.08,0.0
+Delhi,Diclofenac 50 mg tablet,1,0,0,0,280,319.9,0.0
+West Bengal,Pantoprazole 40 mg tablet,2,0,0,0,1600,1595.68,0.0
+Madhya Pradesh,Telmisartan 40 mg tablet,2,0,0,0,900,917.46,0.0
+Rajasthan,Albendazole 400 mg tablet,3,0,0,0,150,182.72,0.0
+Maharashtra,Paracetamol 500 mg tablet,2,0,0,0,2520,2760.61,0.0
+Maharashtra,Ondansetron 4 mg tablet,2,0,0,0,360,385.75,0.0
+Bihar,Amoxicillin + Clavulanic Acid 625 mg tablet,2,0,0,0,455,486.52,0.0
+Delhi,Metronidazole 400 mg tablet,1,0,0,0,280,279.61,0.0
+Kerala,Azithromycin 500 mg tablet,2,0,0,0,360,390.53,0.0
+Gujarat,Domperidone 10 mg tablet,2,0,0,0,525,539.55,0.0
+Telangana,Cefixime 200 mg tablet,2,0,0,0,300,345.38,0.0
+Gujarat,Ondansetron 4 mg tablet,2,0,0,0,420,409.63,0.0
+Karnataka,Metronidazole 400 mg tablet,2,0,0,0,350,356.65,0.0
+Maharashtra,Doxycycline 100 mg capsule,2,0,0,0,200,221.69,0.0
+West Bengal,Iron + Folic Acid 100 mg + 0.5 mg tablet,2,0,0,0,480,539.51,0.0
+Gujarat,Metformin 500 mg SR tablet,2,0,0,0,900,935.22,0.0
+Uttar Pradesh,Levothyroxine 50 mcg tablet,2,0,0,0,720,684.39,0.0
+Tamil Nadu,Montelukast 10 mg tablet,2,0,0,0,480,452.35,0.0
+Telangana,Ondansetron 4 mg tablet,2,0,0,0,420,424.81,0.0
+Delhi,Cetirizine 10 mg tablet,1,0,0,0,720,796.26,0.0
+Tamil Nadu,Cetirizine 10 mg tablet,2,0,0,0,1080,1027.91,0.0
+West Bengal,Montelukast 10 mg tablet,2,0,0,0,420,481.19,0.0
+Uttar Pradesh,Paracetamol 500 mg tablet,2,0,0,0,1560,1566.58,0.0
+West Bengal,Vitamin D3 60000 IU capsule,2,0,0,0,420,430.45,0.0
+Bihar,Amoxicillin 250 mg/5 ml oral suspension,2,0,0,0,225,191.92,0.0
+Tamil Nadu,Doxycycline 100 mg capsule,2,0,0,0,300,331.62,0.0
+Bihar,Paracetamol 650 mg tablet,2,0,0,0,2160,2454.1,0.0
+Madhya Pradesh,Amoxicillin 250 mg/5 ml oral suspension,2,0,0,0,270,305.06,0.0
+West Bengal,Losartan 50 mg tablet,2,0,0,0,630,632.8,0.0
+Telangana,Metformin 500 mg SR tablet,2,0,0,0,1080,1126.35,0.0
+Kerala,Glimepiride 1 mg tablet,2,0,0,0,720,717.65,0.0
+Telangana,Metformin 500 mg tablet,2,0,0,0,1300,1346.46,0.0
+Karnataka,Ondansetron 4 mg tablet,2,0,0,0,300,282.53,0.0
+Karnataka,Ciprofloxacin 500 mg tablet,2,0,0,0,240,255.52,0.0
+Assam,Metformin 500 mg tablet,2,0,0,0,1100,1126.96,0.0
+Rajasthan,Insulin human 100 IU/ml vial,3,0,0,0,140,162.09,0.0
+Madhya Pradesh,Artemether + Lumefantrine 80/480 mg tablet,2,0,0,0,120,117.28,0.0
+Kerala,Montelukast 10 mg tablet,2,0,0,0,480,495.47,0.0
+Tamil Nadu,Diclofenac 50 mg tablet,2,0,0,0,630,619.77,0.0
+Telangana,Amlodipine 5 mg tablet,2,0,0,0,1080,1169.65,0.0
+Tamil Nadu,Metformin 500 mg SR tablet,2,0,0,0,990,1084.68,0.0
+Uttar Pradesh,Azithromycin 500 mg tablet,2,0,0,0,240,238.28,0.0
+Tamil Nadu,Paracetamol 650 mg tablet,2,0,0,0,2400,2445.31,0.0
+Delhi,Montelukast 10 mg tablet,1,0,0,0,300,305.45,0.0
+Gujarat,Ciprofloxacin 500 mg tablet,2,0,0,0,300,325.18,0.0
+Telangana,ORS WHO low-osmolarity sachet,2,0,0,0,600,614.19,0.0
+Uttar Pradesh,Artemether + Lumefantrine 80/480 mg tablet,2,0,0,0,60,57.65,0.0
+Odisha,Paracetamol 650 mg tablet,2,0,0,0,1080,1193.46,0.0
+Kerala,Budesonide + Formoterol 200/6 mcg inhaler,2,0,0,0,120,123.48,0.0
+Madhya Pradesh,Paracetamol 650 mg tablet,2,0,0,0,1200,1292.11,0.0
+Rajasthan,Cefixime 200 mg tablet,3,0,0,0,360,399.05,0.0
+Bihar,Amlodipine 5 mg tablet,2,0,0,0,810,901.81,0.0
+Madhya Pradesh,Insulin human 100 IU/ml vial,2,0,0,0,140,129.9,0.0
+Assam,Salbutamol 100 mcg inhaler,2,0,0,0,315,278.39,0.0
+Bihar,Budesonide + Formoterol 200/6 mcg inhaler,2,0,0,0,200,196.47,0.0
+Punjab,Amlodipine 5 mg tablet,2,0,0,0,900,925.82,0.0
+Uttar Pradesh,Chloroquine 250 mg tablet,2,0,0,0,80,76.26,0.0
+Maharashtra,Artemether + Lumefantrine 80/480 mg tablet,2,0,0,0,60,74.08,0.0
+Telangana,Amoxicillin 250 mg/5 ml oral suspension,2,0,0,0,225,241.99,0.0
+Maharashtra,Chloroquine 250 mg tablet,2,0,0,0,80,104.77,0.0
+Rajasthan,Glimepiride 1 mg tablet,3,0,0,0,630,717.39,0.0
+Odisha,Salbutamol 100 mcg inhaler,2,0,0,0,225,204.26,0.0
+Delhi,Losartan 50 mg tablet,1,0,0,0,270,314.18,0.0
+Karnataka,Paracetamol 650 mg tablet,2,0,0,0,1320,1590.15,0.0
+Odisha,ORS WHO low-osmolarity sachet,2,0,0,0,500,511.86,0.0
+Maharashtra,Ciprofloxacin 500 mg tablet,2,0,0,0,420,432.78,0.0
+Tamil Nadu,Artemether + Lumefantrine 80/480 mg tablet,2,0,0,0,120,109.59,0.0
+Maharashtra,Glimepiride 1 mg tablet,2,0,0,0,630,611.57,0.0
+Rajasthan,Budesonide + Formoterol 200/6 mcg inhaler,3,0,0,0,160,155.45,0.0
+Maharashtra,Zinc sulphate 20 mg dispersible tablet,2,0,0,0,300,292.75,0.0
+Kerala,Ondansetron 4 mg tablet,2,0,0,0,300,333.12,0.0
+Gujarat,Doxycycline 100 mg capsule,2,0,0,0,150,218.17,0.0
+Uttar Pradesh,Insulin human 100 IU/ml vial,2,0,0,0,105,107.25,0.0
+Odisha,Glimepiride 1 mg tablet,2,0,0,0,540,627.91,0.0
+Uttar Pradesh,Budesonide + Formoterol 200/6 mcg inhaler,2,0,0,0,160,133.62,0.0
+Gujarat,Levothyroxine 50 mcg tablet,2,0,0,0,810,831.49,0.0
+West Bengal,Metronidazole 400 mg tablet,2,0,0,0,350,415.43,0.0
+Odisha,Losartan 50 mg tablet,2,0,0,0,450,479.97,0.0
+Delhi,Doxycycline 100 mg capsule,1,0,0,0,150,133.62,0.0
+Karnataka,Domperidone 10 mg tablet,2,0,0,0,375,443.8,0.0
+Delhi,Amoxicillin 500 mg capsule,1,0,0,0,420,422.98,0.0
+Assam,Montelukast 10 mg tablet,2,0,0,0,540,606.45,0.0
+Assam,Insulin human 100 IU/ml vial,2,0,0,0,175,151.2,0.0
+Kerala,Paracetamol 500 mg tablet,2,0,0,0,1560,1943.77,0.0
+Punjab,Amoxicillin 500 mg capsule,2,0,0,0,630,671.99,0.0
+Tamil Nadu,Pantoprazole 40 mg tablet,2,0,0,0,1100,1227.31,0.0
+Bihar,Metronidazole 400 mg tablet,2,0,0,0,420,451.63,0.0
+Madhya Pradesh,Amoxicillin 500 mg capsule,2,0,0,0,630,595.69,0.0
+Karnataka,Paracetamol 500 mg tablet,2,0,0,0,1560,1870.03,0.0
+Gujarat,ORS WHO low-osmolarity sachet,2,0,0,0,500,559.04,0.0
+West Bengal,Salbutamol 100 mcg inhaler,2,0,0,0,225,234.33,0.0
+Tamil Nadu,Levothyroxine 50 mcg tablet,2,0,0,0,1170,1265.91,0.0
+Karnataka,Iron + Folic Acid 100 mg + 0.5 mg tablet,2,0,0,0,480,486.39,0.0
+Gujarat,Zinc sulphate 20 mg dispersible tablet,2,0,0,0,360,343.74,0.0
+Karnataka,Amoxicillin 500 mg capsule,2,0,0,0,350,388.95,0.0
+Assam,Levothyroxine 50 mcg tablet,2,0,0,0,720,748.63,0.0
+Bihar,Iron + Folic Acid 100 mg + 0.5 mg tablet,2,0,0,0,480,510.85,0.0
+Punjab,Zinc sulphate 20 mg dispersible tablet,2,0,0,0,480,529.3,0.0
+Delhi,Metformin 500 mg SR tablet,1,0,0,0,720,742.61,0.0
+Bihar,Vitamin D3 60000 IU capsule,2,0,0,0,420,459.09,0.0
+Tamil Nadu,Iron + Folic Acid 100 mg + 0.5 mg tablet,2,0,0,0,720,762.8,0.0
+Karnataka,Amoxicillin + Clavulanic Acid 625 mg tablet,2,0,0,0,390,378.31,0.0
+Uttar Pradesh,Metronidazole 400 mg tablet,2,0,0,0,210,277.38,0.0
+Madhya Pradesh,Cetirizine 10 mg tablet,2,0,0,0,900,920.27,0.0
+Odisha,Budesonide + Formoterol 200/6 mcg inhaler,2,0,0,0,80,113.64,0.0
+Madhya Pradesh,Atorvastatin 10 mg tablet,2,0,0,0,810,860.52,0.0
+Punjab,Budesonide + Formoterol 200/6 mcg inhaler,2,0,0,0,240,229.22,0.0
+Delhi,Chloroquine 250 mg tablet,1,0,0,0,80,78.75,0.0
+Uttar Pradesh,ORS WHO low-osmolarity sachet,2,0,0,0,400,385.17,0.0
+Maharashtra,Cefixime 200 mg tablet,2,0,0,0,360,427.11,0.0
+Punjab,Chloroquine 250 mg tablet,2,0,0,0,80,117.06,0.0
+Madhya Pradesh,Salbutamol 100 mcg inhaler,2,0,0,0,225,243.28,0.0
+Maharashtra,Ibuprofen 400 mg tablet,2,0,0,0,450,618.09,0.0
+Telangana,Salbutamol 100 mcg inhaler,2,0,0,0,270,303.34,0.0
+Telangana,Glimepiride 1 mg tablet,2,0,0,0,720,759.32,0.0
+Gujarat,Telmisartan 40 mg tablet,2,0,0,0,990,1140.02,0.0
+Uttar Pradesh,Ciprofloxacin 500 mg tablet,2,0,0,0,120,185.18,0.0
+Telangana,Vitamin D3 60000 IU capsule,2,0,0,0,300,342.39,0.0
+Punjab,Ondansetron 4 mg tablet,2,0,0,0,480,490.28,0.0
+Odisha,Amoxicillin 250 mg/5 ml oral suspension,2,0,0,0,180,169.69,0.0
+Madhya Pradesh,Pantoprazole 40 mg tablet,2,0,0,0,1100,1323.13,0.0
+Bihar,Albendazole 400 mg tablet,2,0,0,0,150,227.77,0.0
+Rajasthan,Ciprofloxacin 500 mg tablet,3,0,0,0,300,356.01,0.0
+Madhya Pradesh,Losartan 50 mg tablet,2,0,0,0,630,740.18,0.0
+Rajasthan,Doxycycline 100 mg capsule,3,0,0,0,200,213.85,0.0
+Rajasthan,Metronidazole 400 mg tablet,3,0,0,0,210,336.64,0.0
+Uttar Pradesh,Amoxicillin + Clavulanic Acid 625 mg tablet,2,0,0,0,325,338.78,0.0
+Gujarat,Budesonide + Formoterol 200/6 mcg inhaler,2,0,0,0,160,166.38,0.0
+Delhi,Vitamin D3 60000 IU capsule,1,0,0,0,420,471.12,0.0
+Bihar,Metformin 500 mg SR tablet,2,0,0,0,900,1055.39,0.0
+Madhya Pradesh,Metronidazole 400 mg tablet,2,0,0,0,420,467.41,0.0
+Bihar,Insulin human 100 IU/ml vial,2,0,0,0,140,149.7,0.0
+Assam,Amoxicillin 250 mg/5 ml oral suspension,2,0,0,0,225,218.09,0.0
+Delhi,Telmisartan 40 mg tablet,1,0,0,0,630,704.48,0.0
+Uttar Pradesh,Ondansetron 4 mg tablet,2,0,0,0,120,213.39,0.0
+Odisha,Zinc sulphate 20 mg dispersible tablet,2,0,0,0,180,201.85,0.0
+Rajasthan,Chloroquine 250 mg tablet,3,0,0,0,40,117.25,0.0
+Uttar Pradesh,Vitamin D3 60000 IU capsule,2,0,0,0,120,171.36,0.0
+Rajasthan,ORS WHO low-osmolarity sachet,3,0,0,0,600,673.43,0.0
+Kerala,Chloroquine 250 mg tablet,2,0,0,0,80,93.89,0.0
+Punjab,Iron + Folic Acid 100 mg + 0.5 mg tablet,2,0,0,0,640,793.36,0.0
+Uttar Pradesh,Telmisartan 40 mg tablet,2,0,0,0,540,673.45,0.0
+Uttar Pradesh,Domperidone 10 mg tablet,2,0,0,0,300,296.78,0.0

@@ -1,0 +1,36 @@
+medicine_id,generic_name,strength,dosage_form,therapy_group,base_units_per_store_day,supplier_base_lead_days,order_pack_units,unit_cost_inr,demand_drivers
+MED001,Paracetamol,500 mg,tablet,fever/pain,9.0,3,120,5.0,"fever 0.6, resp 0.3"
+MED002,Paracetamol,650 mg,tablet,fever/pain,8.0,3,120,6.0,"fever 0.7, resp 0.2"
+MED003,Cetirizine,10 mg,tablet,allergy,4.0,3,90,3.0,"allergy 0.8, resp 0.2"
+MED004,ORS,WHO low-osmolarity,sachet,rehydration,3.0,4,100,18.0,"diarrhoea 0.8, heat 0.7"
+MED005,Pantoprazole,40 mg,tablet,gastrointestinal,7.0,4,100,8.0,none
+MED006,Metformin,500 mg,tablet,diabetes,7.0,4,100,4.0,none
+MED007,Metformin,500 mg,SR tablet,diabetes,5.0,4,90,7.0,none
+MED008,Amlodipine,5 mg,tablet,hypertension,5.0,4,90,4.0,none
+MED009,Telmisartan,40 mg,tablet,hypertension,5.0,5,90,8.0,none
+MED010,Atorvastatin,10 mg,tablet,cardiovascular,4.0,5,90,6.0,none
+MED011,Levothyroxine,50 mcg,tablet,thyroid,4.0,5,90,3.0,none
+MED012,Iron + Folic Acid,100 mg + 0.5 mg,tablet,nutrition,3.0,5,80,2.0,none
+MED013,Albendazole,400 mg,tablet,antiparasitic,1.1,6,50,5.0,none
+MED014,Amoxicillin,500 mg,capsule,antibiotic,2.4,4,70,9.0,"resp 0.5, fever 0.2"
+MED015,Amoxicillin + Clavulanic Acid,625 mg,tablet,antibiotic,2.0,5,65,18.0,"resp 0.5, fever 0.2"
+MED016,Azithromycin,500 mg,tablet,antibiotic,1.6,5,60,12.0,"resp 0.6, fever 0.3"
+MED017,Cefixime,200 mg,tablet,antibiotic,1.5,5,60,12.0,"fever 0.5, diarrhoea 0.2"
+MED018,Diclofenac,50 mg,tablet,pain/inflammation,2.5,4,70,4.0,none
+MED019,Domperidone,10 mg,tablet,gastrointestinal,2.8,4,75,4.0,diarrhoea 0.3
+MED020,Salbutamol,100 mcg,inhaler,respiratory,1.0,6,45,90.0,resp 0.8
+MED021,Budesonide + Formoterol,200/6 mcg,inhaler,respiratory,0.7,7,40,180.0,resp 0.7
+MED022,Insulin human,100 IU/ml,vial,diabetes,0.8,5,35,130.0,none
+MED023,Vitamin D3,60000 IU,capsule,supplement,2.0,4,60,12.0,none
+MED024,Ondansetron,4 mg,tablet,antiemetic,1.8,4,60,4.0,"diarrhoea 0.4, fever 0.2"
+MED025,Amoxicillin,250 mg/5 ml,oral suspension,antibiotic,1.1,5,45,35.0,resp 0.7
+MED026,Ibuprofen,400 mg,tablet,fever/pain,3.0,4,90,3.0,fever 0.3
+MED027,Montelukast,10 mg,tablet,respiratory,2.0,5,60,10.0,"resp 0.5, allergy 0.4"
+MED028,Glimepiride,1 mg,tablet,diabetes,3.0,5,90,4.0,none
+MED029,Losartan,50 mg,tablet,hypertension,3.0,5,90,5.0,none
+MED030,Zinc sulphate,20 mg dispersible,tablet,rehydration,1.5,5,60,2.0,diarrhoea 0.9
+MED031,Metronidazole,400 mg,tablet,antibiotic,2.0,4,70,2.0,diarrhoea 0.7
+MED032,Ciprofloxacin,500 mg,tablet,antibiotic,1.5,4,60,5.0,"diarrhoea 0.5, fever 0.2"
+MED033,Doxycycline,100 mg,capsule,antibiotic,1.0,5,50,4.0,"fever 0.6, malaria 0.2"
+MED034,Chloroquine,250 mg,tablet,antimalarial,0.5,6,40,3.0,malaria 1.3
+MED035,Artemether + Lumefantrine,80/480 mg,tablet,antimalarial,0.4,7,30,40.0,malaria 1.4

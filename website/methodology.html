@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8f8">
+  <title>Methodology — PharmaFlow</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="PharmaFlow home">
+      <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 5h10v8h8v10h-8v8H11v-8H3V13h8z" transform="translate(0 -2) scale(.92)"/><path class="brand-cut" d="M9 16h14M16 9v14"/></svg></span>
+      <span><b>pharmaflow</b><small>SUPPLY INTELLIGENCE</small></span>
+    </a>
+    <nav class="top-nav" aria-label="Primary navigation"><a href="index.html">Dashboard</a><a class="active" href="methodology.html">Methodology</a></nav>
+    <div class="top-meta"><span class="dataset-pill"><i></i> PROJECT NOTES</span><a class="avatar" href="index.html" aria-label="Return to dashboard">↗</a></div>
+  </header>
+
+  <main class="methodology-main">
+    <section class="method-hero">
+      <div class="eyebrow"><span class="pulse-dot"></span> FORECASTING FRAMEWORK</div>
+      <h1>Methodology,<br><em>in brief.</em></h1>
+      <p class="intro-copy">How the nightly score, monthly demand outlook and pharmacy reorder list are produced.</p>
+      <div class="method-coverage"><span><b>30</b> pharmacies</span><span><b>15</b> states</span><span><b>35</b> essential medicines</span><span><b>1.84M</b> daily records</span></div>
+    </section>
+
+    <section class="method-grid">
+      <article class="panel method-card">
+        <div class="eyebrow">01 · STOCKOUT CLASSIFIER</div>
+        <h2>Next 7 days</h2>
+        <p>A nightly model estimates whether each pharmacy–medicine pair will run out during the next seven days. It uses stock cover, recent sales, open orders, expected arrivals, supplier fill history, delayed disease signals and location.</p>
+        <div class="split-list"><div><span>Train</span><b>Feb 2022 – Dec 2025</b></div><div><span>Validation</span><b>Jan – Jun 2026</b></div><div><span>Test</span><b>Jul – 8 Oct 2026</b></div></div>
+        <div class="method-metric-row"><div><b>92.5%</b><span>test accuracy</span></div><div><b>0.55</b><span>F1 score</span></div><div><b>0.57</b><span>PR-AUC</span></div><div><b>0.93</b><span>ROC-AUC</span></div></div>
+        <p class="method-footnote">Thresholds are selected on validation dates; the test dates are held out for evaluation.</p>
+      </article>
+
+      <article class="panel method-card">
+        <div class="eyebrow">02 · MONTHLY DEMAND</div>
+        <h2>Oct–Dec 2026</h2>
+        <p>Demand is forecast for 525 state × medicine series. The ensemble combines global gradient boosting, Holt–Winters and SARIMA and is compared against simpler forecasting baselines.</p>
+        <div class="split-list"><div><span>Complete history</span><b>Through Sep 2026</b></div><div><span>Holdout</span><b>Oct 2025 – Sep 2026</b></div><div><span>Forecast months</span><b>Oct, Nov, Dec 2026</b></div></div>
+        <div class="method-metric-row forecast-row"><div><b>90.2%</b><span>ensemble accuracy</span></div><div><b>0.098</b><span>WAPE</span></div><div><b>82.4%</b><span>naive accuracy</span></div></div>
+        <p class="method-footnote">Monthly demand is units sold plus unmet demand. October is forecast from complete monthly data through September.</p>
+      </article>
+
+      <article class="panel method-card wide-method-card">
+        <div class="eyebrow">03 · PHARMACY REORDER PLAN</div>
+        <h2>From risk score to store action</h2>
+        <p>The 15 Oct snapshot scores each pharmacy × medicine pair for 16–22 Oct, then projects stock to 31 Dec using recent store demand, the Oct–Dec state forecast and orders already in transit.</p>
+        <div class="action-summary">
+          <div><b>45</b><span>out within 7 days</span></div>
+          <div><b>37</b><span>at risk</span></div>
+          <div><b>947</b><span>run-out projected by year-end</span></div>
+          <div><b>21</b><span>in stock through 2026</span></div>
+        </div>
+        <p class="method-footnote">Each output row includes the pharmacy and city, probability, run-out date, order-by date, suggested units and reason.</p>
+      </article>
+    </section>
+
+    <aside class="data-note">Data: simulated pharmacy dataset modelled on Indian seasonal and disease patterns (see <a href="data/PROJECT_README.md">project README</a>).</aside>
+    <footer class="method-footer"><a href="index.html">← Back to dashboard</a><span>15 Oct 2026 snapshot · 2022–2026 sales and stock records</span></footer>
+  </main>
+</body>
+</html>

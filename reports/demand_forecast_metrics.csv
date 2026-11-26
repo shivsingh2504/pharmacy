@@ -1,0 +1,9 @@
+method,WAPE,WAPE_months_1_2,series_won,accuracy_1_minus_WAPE
+Ensemble (GBM + Holt-Winters + SARIMA),0.0978,0.0901,87,0.9022
+Gradient boosting (global),0.0989,0.0964,166,0.9011
+Holt-Winters (ETS),0.1042,0.0989,114,0.8958
+SARIMA (auto order),0.11,0.0987,46,0.89
+Seasonal naive (same month last year),0.1213,0.1149,28,0.8787
+ARIMA (auto order),0.1282,0.1146,26,0.8718
+Moving average (3 months),0.1479,0.1524,29,0.8521
+Naive (last month),0.1762,0.1562,29,0.8238

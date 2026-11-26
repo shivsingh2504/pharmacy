@@ -1,0 +1,35 @@
+,stockout_weeks,recall,precision
+Albendazole 400 mg,230.0,0.626,0.527
+Amlodipine 5 mg,264.0,0.527,0.552
+Amoxicillin + Clavulanic Acid 625 mg,239.0,0.548,0.55
+Amoxicillin 250 mg/5 ml,238.0,0.567,0.592
+Amoxicillin 500 mg,202.0,0.589,0.496
+Artemether + Lumefantrine 80/480 mg,267.0,0.689,0.478
+Atorvastatin 10 mg,287.0,0.578,0.568
+Azithromycin 500 mg,247.0,0.571,0.585
+Budesonide + Formoterol 200/6 mcg,116.0,0.569,0.384
+Cefixime 200 mg,155.0,0.548,0.354
+Cetirizine 10 mg,264.0,0.508,0.538
+Chloroquine 250 mg,235.0,0.677,0.558
+Ciprofloxacin 500 mg,173.0,0.532,0.432
+Diclofenac 50 mg,208.0,0.558,0.523
+Domperidone 10 mg,223.0,0.552,0.512
+Doxycycline 100 mg,250.0,0.516,0.516
+Glimepiride 1 mg,221.0,0.534,0.518
+Ibuprofen 400 mg,223.0,0.457,0.438
+Insulin human 100 IU/ml,162.0,0.451,0.468
+Iron + Folic Acid 100 mg + 0.5 mg,155.0,0.735,0.404
+Levothyroxine 50 mcg,314.0,0.576,0.559
+Losartan 50 mg,234.0,0.607,0.589
+Metformin 500 mg,582.0,0.577,0.584
+Metronidazole 400 mg,173.0,0.584,0.51
+Montelukast 10 mg,293.0,0.57,0.553
+ORS WHO low-osmolarity,208.0,0.572,0.556
+Ondansetron 4 mg,237.0,0.527,0.581
+Pantoprazole 40 mg,213.0,0.582,0.515
+Paracetamol 500 mg,313.0,0.585,0.532
+Paracetamol 650 mg,393.0,0.532,0.474
+Salbutamol 100 mcg,175.0,0.463,0.485
+Telmisartan 40 mg,292.0,0.644,0.591
+Vitamin D3 60000 IU,214.0,0.598,0.506
+Zinc sulphate 20 mg dispersible,236.0,0.614,0.539

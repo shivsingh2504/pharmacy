@@ -1,0 +1,705 @@
+state,district,lat,lon,match
+A & N Islands,Nicobar,7.0000167,93.8110528,state_district
+A & N Islands,North And Middle Andaman,12.6112387,92.8316541,state_district
+A & N Islands,South Andaman,10.7056905,92.4874679,state_district
+Andhra Pradesh,Anantapur,14.4438604,76.9753216,amenity
+Andhra Pradesh,Chittoor,13.325036,79.6480611,state_district
+Andhra Pradesh,Cuddapah,14.4956602,78.8349278,village
+Andhra Pradesh,East Godavari,16.9956639,81.7154378,state_district
+Andhra Pradesh,Guntur,16.2853547,80.5686143,state_district
+Andhra Pradesh,Krishna,16.2135466,81.0277844,state_district
+Andhra Pradesh,Kurnool,15.5478804,77.554259,state_district
+Andhra Pradesh,Nellore,14.557001,79.7234781,state_district
+Andhra Pradesh,Prakasam,15.5641955,80.0066786,state_district
+Andhra Pradesh,Srikakulam,18.622438,84.1443764,state_district
+Andhra Pradesh,Vishakapatnam,17.8083414,83.2085594,shop
+Andhra Pradesh,Vizianagaram,18.2760018,83.4662692,state_district
+Andhra Pradesh,West Godavari,16.6443029,81.5885247,state_district
+Arunachal Pradesh,Anjaw,28.1562362,96.8408917,state_district
+Arunachal Pradesh,Changlang,27.2698797,96.0602442,state_district
+Arunachal Pradesh,Dibang Valley,28.8291044,95.9554096,state_district
+Arunachal Pradesh,East Kameng,27.557781,93.0753012,state_district
+Arunachal Pradesh,East Siang,28.0742219,95.4178149,state_district
+Arunachal Pradesh,Kra Daadi,27.9635418,93.7665654,state_district
+Arunachal Pradesh,Kurung Kumey,27.9863677,93.1578347,state_district
+Arunachal Pradesh,Lohit,28.0350162,96.1713515,state_district
+Arunachal Pradesh,Longding,26.8794546,95.3155652,state_district
+Arunachal Pradesh,Lower Dibang Valley,28.2149563,95.878774,state_district
+Arunachal Pradesh,Lower Subansiri,27.6059753,93.8669707,state_district
+Arunachal Pradesh,Namsai,27.7140306,96.0159709,state_district
+Arunachal Pradesh,Papum Pare,27.2863667,93.6187716,state_district
+Arunachal Pradesh,Siang,28.477492,94.8165573,state_district
+Arunachal Pradesh,Tawang,27.6693045,91.9869196,state_district
+Arunachal Pradesh,Tirap,27.030169,95.4979175,state_district
+Arunachal Pradesh,Upper Siang,28.7312046,95.0377315,state_district
+Arunachal Pradesh,Upper Subansiri,28.2596054,94.0938106,state_district
+Arunachal Pradesh,West Kameng,27.2986936,92.4741211,state_district
+Arunachal Pradesh,West Siang,28.1970922,94.48407,state_district
+Assam,Baksa,26.6275689,91.3388551,state_district
+Assam,Barpeta,26.345941,91.039708,state_district
+Assam,Bongaigaon,26.348883,90.6291434,state_district
+Assam,Cachar,24.75864,92.8816648,state_district
+Assam,Chirang,26.6464231,90.624157,state_district
+Assam,Darrang,26.4373481,92.0047145,state_district
+Assam,Dhemaji,27.5945778,94.7254792,state_district
+Assam,Dhubri,26.132275,90.1249962,state_district
+Assam,Dibrugarh,27.400599,94.9950865,state_district
+Assam,Dima Hasao,25.4003625,93.0752292,state_district
+Assam,Goalpara,26.0491877,90.6001859,state_district
+Assam,Golaghat,26.3689557,94.0086553,state_district
+Assam,Hailakandi,24.5076094,92.6267589,state_district
+Assam,Jorhat,26.6500766,94.2700644,state_district
+Assam,Kamrup M,26.1817725,91.6689672,industrial
+Assam,Kamrup R,26.1817725,91.6689672,industrial
+Assam,Karbi Anglong,26.0712781,93.4552969,state_district
+Assam,Karimganj,24.5828196,92.3725487,state_district
+Assam,Kokrajhar,26.4912104,90.1215209,state_district
+Assam,Lakhimpur,27.1763356,94.1992932,state_district
+Assam,Marigaon,26.290712,92.2922184,state_district
+Assam,Nagaon,26.3313646,92.7524763,state_district
+Assam,Nalbari,26.3533632,91.3983662,state_district
+Assam,Sibsagar,27.0216304,94.6672942,trunk
+Assam,Sonitpur,26.7677707,92.7014089,state_district
+Assam,Tinsukia,27.5971709,95.5668529,state_district
+Assam,Udalguri,26.7047238,92.0421507,state_district
+Bihar,Araria,26.2651013,87.3699437,state_district
+Bihar,Arwal,25.1812832,84.6596648,state_district
+Bihar,Aurangabad,24.8033201,84.4110198,state_district
+Bihar,Banka,24.8328273,86.8161114,state_district
+Bihar,Begusarai,25.5125411,86.0883392,state_district
+Bihar,Bhagalpur,25.2861354,87.1304229,state_district
+Bihar,Bhojpur,25.4501182,84.5635193,state_district
+Bihar,Buxar,25.5044834,84.1097525,state_district
+Bihar,Darbhanga,26.0829899,86.0324951,state_district
+Bihar,East Champaran,26.6393261,84.8990136,state_district
+Bihar,Gaya,24.679389,85.0115833,state_district
+Bihar,Gopalganj,26.4211166,84.3739133,state_district
+Bihar,Jamui,24.7562514,86.3011128,state_district
+Bihar,Jehanabad,25.1529579,85.0065043,state_district
+Bihar,Kaimur Bhabua,25.0398678,83.6085775,amenity
+Bihar,Katihar,25.5586421,87.6457196,state_district
+Bihar,Khagaria,25.4930513,86.6982264,state_district
+Bihar,Kishanganj,26.2984144,87.9466715,state_district
+Bihar,Lakhisarai,25.1543938,86.1744959,state_district
+Bihar,Madhepura,25.7806118,86.9364753,state_district
+Bihar,Madhubani,26.3503076,86.2296424,state_district
+Bihar,Munger,25.2202864,86.5161484,state_district
+Bihar,Muzaffarpur,26.1482548,85.3316097,state_district
+Bihar,Nalanda,25.211599,85.4484611,state_district
+Bihar,Nawada,24.8173249,85.5179085,state_district
+Bihar,Patna,25.4680538,85.1952852,state_district
+Bihar,Purnia,25.7758723,87.4087667,state_district
+Bihar,Rohtas,24.9394143,84.0197031,state_district
+Bihar,Saharsa,25.8330757,86.6143751,state_district
+Bihar,Samastipur,25.7747885,85.8672314,state_district
+Bihar,Saran,25.9214451,84.7759731,state_district
+Bihar,Sheikhpura,25.1250741,85.8160771,state_district
+Bihar,Sheohar,26.4934234,85.2717561,state_district
+Bihar,Sitamarhi,26.5712894,85.6001549,state_district
+Bihar,Siwan,26.131008,84.3910745,state_district
+Bihar,Supaul,26.2768089,86.7959614,state_district
+Bihar,Vaishali,25.7491703,85.3972164,state_district
+Bihar,West Champaran,27.0518367,84.3351209,state_district
+Chandigarh,Chandigarh,30.729844,76.7841457,state_district
+Chhattisgarh,Balod,20.7277192,81.1446948,state_district
+Chhattisgarh,Baloda Bazar,21.5731848,82.2994821,state_district
+Chhattisgarh,Balrampur,23.6282576,83.4810916,state_district
+Chhattisgarh,Bastar,19.1191283,81.8291865,state_district
+Chhattisgarh,Bemetra,21.6783867,81.4412578,state_district
+Chhattisgarh,Bijapur,18.7935679,80.815939,town
+Chhattisgarh,Bilaspur,22.1638486,82.1365923,state_district
+Chhattisgarh,Dantewada,18.8640648,81.3833947,state_district
+Chhattisgarh,Dhamtari,20.5326259,81.7155987,state_district
+Chhattisgarh,Durg,21.1982964,81.4007922,state_district
+Chhattisgarh,Gariyaband,20.5267561,82.1917217,county
+Chhattisgarh,Janjgir Champa,21.986403,82.5536606,state_district
+Chhattisgarh,Jashpur,22.770251,83.9708013,state_district
+Chhattisgarh,Kanker,20.0897264,80.674601,shop
+Chhattisgarh,Kawardha,22.0087367,81.217771,amenity
+Chhattisgarh,Kondagaon,19.5885769,81.6628742,town
+Chhattisgarh,Korba,22.5198217,82.6350029,state_district
+Chhattisgarh,Koriya,23.476254,82.4776374,state_district
+Chhattisgarh,Mahasamund,21.1922846,82.4890263,state_district
+Chhattisgarh,Mungeli,22.0661098,81.6874282,town
+Chhattisgarh,Narayanpur,19.5842032,81.1136986,state_district
+Chhattisgarh,Raigarh,22.2361795,83.3529534,state_district
+Chhattisgarh,Raipur,21.2809089,81.8164073,state_district
+Chhattisgarh,Rajnandgaon,21.0684425,80.7970779,state_district
+Chhattisgarh,Sukma,18.2665423,81.2925234,state_district
+Chhattisgarh,Surajpur,23.3577769,82.9761277,state_district
+Chhattisgarh,Surguja,22.9470108,83.1656868,state_district
+Dadra & Nagar Haveli,Dadra And Nagar Haveli,20.2733946,73.0044983,state_district
+Daman & Diu,Daman,20.416667,72.883333,state
+Daman & Diu,Diu,20.7181749,70.9323834,state_district
+Delhi,Central,28.6388694,77.1616692,state_district
+Delhi,East,28.7185203,77.2645076,state_district
+Delhi,New Delhi,28.5915539,77.1321486,state_district
+Delhi,North,28.7063083,77.1087892,state_district
+Delhi,North East,28.7185203,77.2645076,state_district
+Delhi,North West,28.7063083,77.1087892,state_district
+Delhi,Shahdara,28.6734557,77.2922087,railway
+Delhi,South,28.4992605,77.1743624,state_district
+Delhi,South East,28.5658014,77.2570967,state_district
+Delhi,South West,28.5856255,77.0704986,shop
+Delhi,West,28.7063083,77.1087892,state_district
+Goa,North Goa,15.6038925,73.9967006,state_district
+Goa,South Goa,15.3376121,73.9937035,state_district
+Gujarat,Ahmedabad,22.745539,72.2974907,state_district
+Gujarat,Amreli,21.4176122,71.249609,state_district
+Gujarat,Anand,22.4739858,72.7361779,state_district
+Gujarat,Aravalli,23.4843216,73.3986096,state_district
+Gujarat,Banas Kantha,24.25,72.5,county
+Gujarat,Bharuch,21.8357373,72.8820876,state_district
+Gujarat,Bhavnagar,21.5656705,71.9077622,state_district
+Gujarat,Botad,22.0467097,71.6689617,state_district
+Gujarat,Chhotaudepur,22.2224345,73.7778749,state_district
+Gujarat,Dahod,22.9194099,74.1342725,state_district
+Gujarat,Devbhumi Dwarka,22.2533601,68.9669306,building
+Gujarat,Gandhinagar,23.2819525,72.6536309,state_district
+Gujarat,Gir Somnath,20.9298181,70.7627578,state_district
+Gujarat,Jamnagar,22.32997,70.1327524,state_district
+Gujarat,Junagadh,21.3364779,70.4250428,state_district
+Gujarat,Kachchh,22.8200716,69.5188867,industrial
+Gujarat,Kheda,22.8532503,72.9953586,state_district
+Gujarat,Mahesana,23.5705467,72.4568752,state_district
+Gujarat,Mahisagar,23.1912194,73.6644398,state_district
+Gujarat,Morbi,22.8003959,70.886232,state_district
+Gujarat,Narmada,21.7392624,73.6262458,state_district
+Gujarat,Navsari,20.829714,73.0332342,state_district
+Gujarat,Panch Mahals,23.0,74.0,county
+Gujarat,Patan,23.773753,71.6798581,state_district
+Gujarat,Porbandar,21.602975,69.8538067,state_district
+Gujarat,Rajkot,22.069288,71.0288686,state_district
+Gujarat,Sabar Kantha,23.5,73.25,county
+Gujarat,Surat,21.1923647,72.9551023,state_district
+Gujarat,Surendranagar,22.8251395,71.6209736,state_district
+Gujarat,Tapi,21.1916567,73.5560631,state_district
+Gujarat,The Dangs,20.75,73.75,county
+Gujarat,Vadodara,22.3179455,73.3048674,state_district
+Gujarat,Valsad,20.4321957,73.1409893,state_district
+Haryana,Ambala,30.3435002,76.9493554,state_district
+Haryana,Bhiwani,28.7328101,75.8928296,state_district
+Haryana,Charkhi Dadri,28.6000997,76.1123707,state_district
+Haryana,Faridabad,28.3568524,77.3264937,state_district
+Haryana,Fatehabad,29.5359209,75.5752901,state_district
+Haryana,Gurugram,28.4492944,77.0306587,amenity
+Haryana,Hisar,29.2396596,75.8174505,state_district
+Haryana,Jhajjar,28.5964461,76.6505366,state_district
+Haryana,Jind,29.4494987,76.3736217,state_district
+Haryana,Kaithal,29.8536764,76.4684323,state_district
+Haryana,Karnal,29.7255766,76.9106924,state_district
+Haryana,Kurukshetra,30.0606702,76.7631053,state_district
+Haryana,Mahendragarh,28.1326971,76.1697448,state_district
+Haryana,Mewat,27.9935177,77.0419634,state_district
+Haryana,Palwal,28.0599426,77.3223422,state_district
+Haryana,Panchkula,30.689535,76.9947922,state_district
+Haryana,Panipat,29.3472909,76.8871622,state_district
+Haryana,Rewari,28.2180521,76.5816859,state_district
+Haryana,Rohtak,28.8900602,76.5873106,state_district
+Haryana,Sirsa,29.6063041,74.9036568,state_district
+Haryana,Sonipat,29.0414186,76.922715,state_district
+Haryana,Yamunanagar,30.2158611,77.3256507,state_district
+Himachal Pradesh,Bilaspur,31.3380959,76.7611631,town
+Himachal Pradesh,Chamba,32.6923316,76.1631552,state_district
+Himachal Pradesh,Hamirpur,31.6539866,76.5403633,state_district
+Himachal Pradesh,Kangra,32.0768665,76.2985872,state_district
+Himachal Pradesh,Kinnaur,31.593013,78.3281417,state_district
+Himachal Pradesh,Kullu,31.8778325,77.4495659,state_district
+Himachal Pradesh,Lahul Spiti,32.501886,77.5793852,state_district
+Himachal Pradesh,Mandi,31.6516617,77.0092542,state_district
+Himachal Pradesh,Shimla,31.2387672,77.7185684,state_district
+Himachal Pradesh,Sirmaur,30.6991321,77.4465304,state_district
+Himachal Pradesh,Solan,31.0568119,76.850301,state_district
+Himachal Pradesh,Una,31.5834642,76.2351452,state_district
+Jammu & Kashmir,Anantnag,33.8096849,75.2494527,state_district
+Jammu & Kashmir,Badgam,33.9967209,74.7904646,office
+Jammu & Kashmir,Bandipora,34.2873567,74.4617919,amenity
+Jammu & Kashmir,Baramula,34.566667,74.75,county
+Jammu & Kashmir,Doda,33.1341373,75.587915,state_district
+Jammu & Kashmir,Ganderbal,34.2889322,75.0407983,state_district
+Jammu & Kashmir,Jammu,32.7681864,74.9211318,state_district
+Jammu & Kashmir,Kargil,34.5601066,76.1262534,amenity
+Jammu & Kashmir,Kathua,32.5825837,75.6104797,state_district
+Jammu & Kashmir,Kishtwar,33.61562,75.8793972,state_district
+Jammu & Kashmir,Kulgam,33.6250187,74.6949458,state_district
+Jammu & Kashmir,Kupwara,34.5140696,74.191367,state_district
+Jammu & Kashmir,Leh Ladakh,34.1634271,77.5843437,amenity
+Jammu & Kashmir,Poonch,33.702939,74.2499015,state_district
+Jammu & Kashmir,Pulwama,33.9490472,75.0418335,state_district
+Jammu & Kashmir,Rajouri,33.2663678,74.343847,state_district
+Jammu & Kashmir,Ramban,33.3332892,75.1984763,state_district
+Jammu & Kashmir,Reasi,33.2059909,74.8626794,state_district
+Jammu & Kashmir,Samba,32.5759118,75.1203446,state_district
+Jammu & Kashmir,Shopian,33.7207837,74.7714244,state_district
+Jammu & Kashmir,Srinagar,34.1178785,74.9659189,state_district
+Jammu & Kashmir,Udhampur,32.911964,75.3265845,state_district
+Jharkhand,Bokaro,23.6991279,85.9910689,state_district
+Jharkhand,Chatra,24.1062316,84.8623379,state_district
+Jharkhand,Deoghar,24.3284257,86.7182506,state_district
+Jharkhand,Dhanbad,23.8451969,86.4636588,state_district
+Jharkhand,Dumka,24.3159312,87.2720833,state_district
+Jharkhand,Garhwa,24.053577,83.6526818,state_district
+Jharkhand,Giridih,24.3314546,86.1548117,state_district
+Jharkhand,Godda,24.8645886,87.2984838,state_district
+Jharkhand,Gumla,23.1603759,84.4599565,state_district
+Jharkhand,Hazaribagh,24.0866962,85.4912231,state_district
+Jharkhand,Jamtara,23.9801639,86.9243637,state_district
+Jharkhand,Khunti,22.9281801,85.2814475,state_district
+Jharkhand,Kodarma,24.5423802,85.69301,state_district
+Jharkhand,Latehar,23.6880057,84.4969551,state_district
+Jharkhand,Lohardaga,23.4770044,84.6986684,state_district
+Jharkhand,Pakur,24.5325908,87.593232,state_district
+Jharkhand,Palamu,24.2212983,84.1725565,state_district
+Jharkhand,Pashchimi Singhbhum,22.4282857,85.5317483,state_district
+Jharkhand,Purbi Singhbhum,22.613184,86.3819399,state_district
+Jharkhand,Ramgarh,23.693479,85.5215989,state_district
+Jharkhand,Ranchi,23.3007039,85.3738838,state_district
+Jharkhand,Sahibganj,25.0320437,87.691764,state_district
+Jharkhand,Saraikela,22.709294,85.942177,amenity
+Jharkhand,Simdega,22.5904573,84.5464805,state_district
+Karnataka,Bagalkote,16.2903648,75.5915819,state_district
+Karnataka,Bangalore Rural,13.0010872,77.3361225,county
+Karnataka,Bangalore Urban,12.9461554,77.5503844,state_district
+Karnataka,Belgaum,15.8636925,74.5076072,amenity
+Karnataka,Bellary,15.1410382,76.9616911,industrial
+Karnataka,Bidar,18.0207297,77.2487204,state_district
+Karnataka,Bijapur,16.814415,75.8933856,state_district
+Karnataka,Chamrajnagar,11.9269937,76.9424311,amenity
+Karnataka,Chikkaballapur,13.0993764,77.388729,primary
+Karnataka,Chikmagalur,13.318014,75.7738743,city
+Karnataka,Chitradurga,14.3049174,76.5296667,state_district
+Karnataka,Dakshina Kannada,12.8226434,75.2265036,state_district
+Karnataka,Davanagere,14.2558835,75.8303421,state_district
+Karnataka,Dharwad,15.3707296,75.1332867,state_district
+Karnataka,Gadag,15.416692,75.6815801,state_district
+Karnataka,Gulbarga,17.166667,77.083333,county
+Karnataka,Hassan,13.0301852,76.1744968,state_district
+Karnataka,Haveri,14.7180268,75.3656423,state_district
+Karnataka,Kodagu,12.3827332,75.6640715,state_district
+Karnataka,Kolar,13.1805066,78.2669329,state_district
+Karnataka,Koppal,15.5748238,76.3118494,state_district
+Karnataka,Mandya,12.6368939,76.7275477,state_district
+Karnataka,Mysore,12.3158617,76.6240981,amenity
+Karnataka,Raichur,16.0547194,76.9003647,state_district
+Karnataka,Ramanagar,12.6992524,77.244408,building
+Karnataka,Shimoga,14.0556503,75.2380553,state_district
+Karnataka,Tumkur,13.4999406,77.0002445,county
+Karnataka,Udupi,13.5269784,74.8731879,state_district
+Karnataka,Uttara Kannada,14.7253795,74.6403389,state_district
+Karnataka,Yadgir,16.5744123,76.9254434,state_district
+Kerala,Alappuzha,9.5003416,76.4123364,state_district
+Kerala,Ernakulam,10.0383947,76.5074145,state_district
+Kerala,Idukki,9.8154785,76.9991599,state_district
+Kerala,Kannur,11.9863343,75.5479704,state_district
+Kerala,Kasaragod,12.4221964,75.1904446,state_district
+Kerala,Kollam,8.9674039,76.8585783,state_district
+Kerala,Kottayam,9.6287383,76.6455326,state_district
+Kerala,Kozhikkode,10.9302179,75.9115889,office
+Kerala,Malappuram,11.1065685,76.1101742,state_district
+Kerala,Palakkad,10.7873692,76.4742172,state_district
+Kerala,Pathanamthitta,9.2780841,76.9737443,state_district
+Kerala,Thiruvananthapuram,8.5769705,77.0501246,state_district
+Kerala,Thrissur,10.4786969,76.2736512,state_district
+Kerala,Wayanad,11.7151291,76.1271185,state_district
+Lakshadweep,Lakshadweep,10.8132489,73.6804621,state_district
+Madhya Pradesh,Agar Malwa,23.935092,76.1449595,state_district
+Madhya Pradesh,Alirajpur,22.2859525,74.3545628,state_district
+Madhya Pradesh,Anuppur,23.0346179,81.7510255,state_district
+Madhya Pradesh,Ashok Nagar,24.5792434,77.7279725,railway
+Madhya Pradesh,Balaghat,21.8611589,80.3237105,state_district
+Madhya Pradesh,Barwani,21.7514248,74.8915957,state_district
+Madhya Pradesh,Betul,21.8797472,77.8753651,state_district
+Madhya Pradesh,Bhind,26.3518828,78.6863189,state_district
+Madhya Pradesh,Bhopal,23.4839759,77.3928507,state_district
+Madhya Pradesh,Burhanpur,21.334867,76.3708803,state_district
+Madhya Pradesh,Chhatarpur,24.7606089,79.6781776,state_district
+Madhya Pradesh,Chhindwada,23.3818575,77.2590768,village
+Madhya Pradesh,Damoh,23.7981005,79.5419356,state_district
+Madhya Pradesh,Datia,25.9182947,78.6644962,state_district
+Madhya Pradesh,Dewas,22.8057498,76.2940408,state_district
+Madhya Pradesh,Dhar,22.5786572,75.2258637,state_district
+Madhya Pradesh,Dindori,22.9070871,80.8846924,state_district
+Madhya Pradesh,Guna,24.5001772,77.2600959,state_district
+Madhya Pradesh,Gwalior,26.0287495,78.1570654,state_district
+Madhya Pradesh,Harda,22.2427973,77.1179173,state_district
+Madhya Pradesh,Hoshangabad,22.6503147,77.7509281,county
+Madhya Pradesh,Indore,22.7108119,75.8076918,state_district
+Madhya Pradesh,Jabalpur,23.2230231,79.9825642,state_district
+Madhya Pradesh,Jhabua,22.8869652,74.7243249,state_district
+Madhya Pradesh,Katni,23.7176393,80.2610181,state_district
+Madhya Pradesh,Khandwa,21.9769779,76.5675344,state_district
+Madhya Pradesh,Khargone,21.9544729,75.7521248,state_district
+Madhya Pradesh,Mandla,22.6871074,80.5816341,state_district
+Madhya Pradesh,Mandsaur,24.2628148,75.385692,state_district
+Madhya Pradesh,Morena,26.3849794,77.8612721,state_district
+Madhya Pradesh,Narsinghpur,22.934556,79.0867849,state_district
+Madhya Pradesh,Neemuch,24.6305517,75.1829,state_district
+Madhya Pradesh,Panna,24.4498931,80.1462723,state_district
+Madhya Pradesh,Raisen,23.2675909,78.1727134,state_district
+Madhya Pradesh,Rajgarh,23.8716707,76.7744703,state_district
+Madhya Pradesh,Ratlam,23.50222,74.9551534,state_district
+Madhya Pradesh,Rewa,24.7560846,81.3810574,state_district
+Madhya Pradesh,Sagar,23.8083076,78.758254,state_district
+Madhya Pradesh,Satna,24.6954445,80.7770348,state_district
+Madhya Pradesh,Sehore,23.1150041,77.0665356,state_district
+Madhya Pradesh,Seoni,22.2748109,79.7202522,state_district
+Madhya Pradesh,Shahdol,23.3002343,81.364771,town
+Madhya Pradesh,Shajapur,23.4171002,76.6074794,state_district
+Madhya Pradesh,Sheopur,25.7499267,76.9212945,state_district
+Madhya Pradesh,Shivpuri,25.3741215,77.8278866,state_district
+Madhya Pradesh,Sidhi,24.2112687,81.7000415,state_district
+Madhya Pradesh,Singroli,24.2431343,82.3827672,state_district
+Madhya Pradesh,Tikamgarh,24.8552105,79.0472546,state_district
+Madhya Pradesh,Ujjain,23.2933285,75.6263115,state_district
+Madhya Pradesh,Umaria,23.6431837,80.9419078,state_district
+Madhya Pradesh,Vidisha,23.8463004,77.8370209,state_district
+Maharashtra,Ahmadnagar,19.074352,74.7219979,railway
+Maharashtra,Akola,20.7618122,77.1921157,state_district
+Maharashtra,Amravati,21.1545412,77.6442962,state_district
+Maharashtra,Aurangabad,19.8717769,75.321076,amenity
+Maharashtra,Bhandara,21.1225869,79.794509,state_district
+Maharashtra,Bid,18.9699344,75.7647436,amenity
+Maharashtra,Brihan Mumbai,18.9276624,72.8270393,office
+Maharashtra,Buldana,20.1292436,76.5052211,motorway
+Maharashtra,Chandrapur,20.0967555,79.5045475,state_district
+Maharashtra,Dhule,21.1305215,74.4900614,state_district
+Maharashtra,Gadchiroli,19.7590704,80.1622807,state_district
+Maharashtra,Gondiya,21.1456285,80.2683867,state_district
+Maharashtra,Hingoli,19.5431163,77.1739432,state_district
+Maharashtra,Jalgaon,20.8428827,75.5261246,state_district
+Maharashtra,Jalna,19.918833,75.8708599,state_district
+Maharashtra,Kolhapur,16.4626695,74.0894749,state_district
+Maharashtra,Latur,18.3553347,76.7548997,state_district
+Maharashtra,Nagpur,21.1529647,79.0145059,state_district
+Maharashtra,Nanded,19.0942729,77.4832628,state_district
+Maharashtra,Nandurbar,21.5141622,74.5405513,state_district
+Maharashtra,Nashik,20.2254559,74.104233,state_district
+Maharashtra,Osmanabad,18.169844,76.1179632,state_district
+Maharashtra,Palghar,19.757249,73.0931199,state_district
+Maharashtra,Parbhani,19.2901981,76.6026443,state_district
+Maharashtra,Pune,18.6448627,73.9224157,state_district
+Maharashtra,Raigarh,19.0342426,73.0627866,amenity
+Maharashtra,Ratnagiri,17.2826079,73.4569787,state_district
+Maharashtra,Sangli,17.1726928,74.5867654,state_district
+Maharashtra,Satara,17.6361289,74.2982781,state_district
+Maharashtra,Sindhudurg,16.1357193,73.6522086,state_district
+Maharashtra,Solapur,17.8499067,75.2763203,state_district
+Maharashtra,Thane,19.3653598,73.3685437,state_district
+Maharashtra,Wardha,20.8256231,78.6131455,state_district
+Maharashtra,Washim,20.2874178,77.2369655,state_district
+Maharashtra,Yavatmal,20.0638677,78.3565663,state_district
+Manipur,Bishnupur,24.5263926,93.800487,state_district
+Manipur,Chandel,24.1700959,94.0059673,state_district
+Manipur,Churachandpur,24.3095833,93.675022,state_district
+Manipur,Imphal East,24.8326698,94.0168859,state_district
+Manipur,Imphal West,24.7590802,93.8617365,state_district
+Manipur,Senapati,25.3933697,94.1501773,state_district
+Manipur,Tamenglong,25.0648711,93.5465432,state_district
+Manipur,Thoubal,24.6203931,94.0104782,state_district
+Manipur,Ukhrul,25.3121261,94.4754982,state_district
+Meghalaya,East Garo Hills,25.6184946,90.6342162,state_district
+Meghalaya,East Jaintia Hills,25.2515761,92.4840501,state_district
+Meghalaya,East Khasi Hills,25.4023736,91.8317178,state_district
+Meghalaya,North Garo Hills,25.8619841,90.7017705,state_district
+Meghalaya,Ri Bhoi,25.8764026,91.8567574,state_district
+Meghalaya,South Garo Hills,25.347969,90.5657773,state_district
+Meghalaya,South West Garo Hills,25.444631,89.9969655,state_district
+Meghalaya,South West Khasi Hills,25.3307221,91.3217388,state_district
+Meghalaya,West Garo Hills,25.6065343,90.2038335,state_district
+Meghalaya,West Jaintia Hills,25.4425965,92.2988275,state_district
+Meghalaya,West Khasi Hills,25.5814429,91.0851094,state_district
+Mizoram,Aizawl East,23.8608788,92.864694,state_district
+Mizoram,Aizawl West,23.8608788,92.864694,state_district
+Mizoram,Champhai,23.5443743,93.3479506,state_district
+Mizoram,Kolasib,24.1905469,92.7136595,state_district
+Mizoram,Lawngtlai,22.3913377,92.7397189,state_district
+Mizoram,Lunglei,22.9519972,92.6336207,state_district
+Mizoram,Mamit,23.7564387,92.4515374,state_district
+Mizoram,Saiha,22.2876724,93.01336,state_district
+Mizoram,Serchhip,23.3052514,92.8455124,state_district
+Nagaland,Dimapur,25.9041378,93.7177609,state_district
+Nagaland,Kiphire,25.8117088,94.8474036,state_district
+Nagaland,Kohima,25.7169804,94.0982194,state_district
+Nagaland,Longleng,26.5839315,94.8045481,state_district
+Nagaland,Mokokchung,26.4795861,94.5105275,state_district
+Nagaland,Mon,26.666667,95.0,county
+Nagaland,Peren,25.4499691,93.6001738,state_district
+Nagaland,Phek,25.6700924,94.3843925,state_district
+Nagaland,Tuensang,26.2342107,94.741553,state_district
+Nagaland,Wokha,26.242251,94.1921153,state_district
+Nagaland,Zunheboto,26.0123803,94.5123719,state_district
+Odisha,Anugul,20.840025,85.094119,amenity
+Odisha,Balangir,20.6095183,83.1673029,state_district
+Odisha,Baleshwar,21.5197916,86.8790638,state_district
+Odisha,Bargarh,21.2319922,83.5652737,state_district
+Odisha,Baudh,20.8403108,84.3215369,amenity
+Odisha,Bhadrak,20.9854052,86.5934226,state_district
+Odisha,Cuttack,20.3700655,85.4697256,state_district
+Odisha,Deogarh,21.5343954,84.7296792,amenity
+Odisha,Dhenkanal,20.8351494,85.6022305,state_district
+Odisha,Gajapati,19.1966026,84.1930634,state_district
+Odisha,Ganjam,19.6090068,84.7080633,state_district
+Odisha,Jagatsinghpur,20.2516977,86.1798481,amenity
+Odisha,Jajapur,20.8495779,86.3289705,amenity
+Odisha,Jharsuguda,21.8019368,83.9713964,state_district
+Odisha,Kalahandi,19.8265757,83.0408702,state_district
+Odisha,Kandhamal,20.1306939,84.0790476,state_district
+Odisha,Kendrapara,20.5475164,86.5296168,state_district
+Odisha,Keonjhar,21.5,85.5,county
+Odisha,Khordha,20.0538149,85.5023308,state_district
+Odisha,Koraput,18.7232023,82.6100596,state_district
+Odisha,Malkangiri,18.2744685,81.9520316,state_district
+Odisha,Mayurbhanj,21.9156338,86.3961824,state_district
+Odisha,Nabarangapur,19.6096232,82.2987685,state_district
+Odisha,Nayagarh,20.2393682,85.050728,state_district
+Odisha,Nuapada,20.5412657,82.5292352,state_district
+Odisha,Puri,19.8343066,85.6853295,state_district
+Odisha,Rayagada,19.4426698,83.5873053,state_district
+Odisha,Sambalpur,21.5570606,84.1528515,state_district
+Odisha,Sonapur,20.8436121,83.9073153,amenity
+Odisha,Sundargarh,22.0605153,83.9359154,state_district
+Puducherry,Karaikal,10.9156489,79.8069488,state_district
+Puducherry,Mahe,11.6995635,75.5366682,amenity
+Puducherry,Pondicherry,11.9340568,79.8306447,city
+Puducherry,Yanam,16.7385032,82.2106199,town
+Punjab,Amritsar,31.7685759,74.8315603,state_district
+Punjab,Barnala,30.3716802,75.5039887,state_district
+Punjab,Bathinda,30.1794814,75.0471098,state_district
+Punjab,Faridkot,30.6014507,74.7950176,state_district
+Punjab,Fatehgarh Sahib,30.6634042,76.3803,state_district
+Punjab,Fazilka,30.3198406,74.1217943,state_district
+Punjab,Firozpur,30.8753832,74.6525438,state_district
+Punjab,Gurdaspur,31.9037264,75.2275587,state_district
+Punjab,Hoshiarpur,31.6092942,75.8459754,state_district
+Punjab,Jalandhar,31.2922312,75.5678878,state_district
+Punjab,Kapurthala,31.3856476,75.3053304,state_district
+Punjab,Ludhiana,30.789407,75.8269724,state_district
+Punjab,Mansa,29.8764133,75.4889564,state_district
+Punjab,Moga,30.7877554,75.159359,state_district
+Punjab,Mohali Sas Nagar,30.7389735,76.7108256,amenity
+Punjab,Muktsar,30.2867162,74.5262234,state_district
+Punjab,Nawanshahr,31.0208111,76.0882819,amenity
+Punjab,Pathankot,32.3021899,75.6589406,state_district
+Punjab,Patiala,30.2092778,76.3397231,state_district
+Punjab,Rupnagar,31.0917102,76.5289701,state_district
+Punjab,Sangrur,30.135717,75.8533326,state_district
+Punjab,Tarn Taran,31.3212453,74.8416687,state_district
+Rajasthan,Ajmer,26.3318872,74.7169752,state_district
+Rajasthan,Alwar,27.4140049,76.6170387,state_district
+Rajasthan,Banswara,23.4915047,74.3502172,state_district
+Rajasthan,Baran,24.9208165,76.6821985,state_district
+Rajasthan,Barmer,25.5814853,71.1924922,state_district
+Rajasthan,Bharatpur,27.0246959,77.2920116,state_district
+Rajasthan,Bhilwara,25.470994,74.6961316,state_district
+Rajasthan,Bikaner,28.1161617,73.110567,state_district
+Rajasthan,Bundi,25.4367659,75.7361471,state_district
+Rajasthan,Chittaurgarh,24.5,74.5,county
+Rajasthan,Churu,28.2047781,74.6912996,state_district
+Rajasthan,Dausa,26.8048659,76.4437457,state_district
+Rajasthan,Dhaulpur,26.6530332,77.6241037,state_district
+Rajasthan,Dungarpur,23.6723053,73.8166419,state_district
+Rajasthan,Ganganagar,29.5,74.0,county
+Rajasthan,Hanumangarh,29.3659533,74.298429,state_district
+Rajasthan,Jaipur,26.9784335,75.7122089,state_district
+Rajasthan,Jaisalmer,27.0264162,70.777512,state_district
+Rajasthan,Jalor,25.166667,72.25,county
+Rajasthan,Jhalawar,24.3132368,76.5221078,state_district
+Rajasthan,Jhunjhunun,28.0,75.5,county
+Rajasthan,Jodhpur,26.410532,72.9646645,state_district
+Rajasthan,Karauli,26.5158329,77.0565965,state_district
+Rajasthan,Kota,25.196683,76.0009687,state_district
+Rajasthan,Nagaur,26.9873443,73.7389011,state_district
+Rajasthan,Pali,25.4552211,73.419389,state_district
+Rajasthan,Pratapgarh,24.0232221,74.6250275,state_district
+Rajasthan,Rajsamand,25.2892459,73.8241077,state_district
+Rajasthan,Sawai Madhopur,26.2290186,76.3043561,state_district
+Rajasthan,Sikar,27.6624156,75.0279971,state_district
+Rajasthan,Sirohi,24.8114047,72.8300257,state_district
+Rajasthan,Tonk,26.1223198,75.6632235,state_district
+Rajasthan,Udaipur,24.453502,73.4070437,state_district
+Sikkim,East,27.3338349,88.614658,office
+Sikkim,North,27.666667,88.5,county
+Sikkim,South,27.333333,88.416667,county
+Sikkim,West,22.5484828,88.3515458,tourism
+Tamil Nadu,Ariyalur,11.1530559,79.2585797,state_district
+Tamil Nadu,Chennai,13.0439027,80.2210775,state_district
+Tamil Nadu,Coimbatore,10.8124445,77.0796084,state_district
+Tamil Nadu,Cuddalore,11.5202071,79.3396356,state_district
+Tamil Nadu,Dharmapuri,12.1456131,78.1132217,state_district
+Tamil Nadu,Dindigul,10.4257161,77.8154728,state_district
+Tamil Nadu,Erode,11.4905282,77.3505274,state_district
+Tamil Nadu,Kancheepuram,12.8796052,79.7042762,municipality
+Tamil Nadu,Kanniyakumari,8.3279814,77.3541173,state_district
+Tamil Nadu,Karur,10.8217671,78.3828654,state_district
+Tamil Nadu,Krishnagiri,12.5152075,78.0093769,state_district
+Tamil Nadu,Madurai,9.9369266,78.007823,state_district
+Tamil Nadu,Nagapattinam,10.6026203,79.7619348,state_district
+Tamil Nadu,Namakkal,11.3033889,78.118604,state_district
+Tamil Nadu,Nilgiris,11.4449997,76.69752,state_district
+Tamil Nadu,Perambalur,11.2902641,78.9300404,state_district
+Tamil Nadu,Pudukkottai,10.2903072,78.8173617,state_district
+Tamil Nadu,Ramanathapuram,9.5205576,78.5184635,state_district
+Tamil Nadu,Salem,11.6469616,78.2106958,state_district
+Tamil Nadu,Sivaganga,9.8486881,78.4870461,town
+Tamil Nadu,Thanjavur,10.659037,79.2014278,state_district
+Tamil Nadu,Theni,9.8692558,77.4222974,state_district
+Tamil Nadu,Thiruvallur,13.2537619,80.0562572,state_district
+Tamil Nadu,Thiruvarur,10.6878621,79.4979437,state_district
+Tamil Nadu,Tiruchirappalli,10.8504608,78.724533,state_district
+Tamil Nadu,Tirunelveli,8.5495014,77.5805178,state_district
+Tamil Nadu,Tirupur,11.1671878,77.3472673,amenity
+Tamil Nadu,Tiruvanamalai,12.4289282,78.99915,state_district
+Tamil Nadu,Toothukudi,8.8457035,77.9938178,state_district
+Tamil Nadu,Vellore,12.9021849,79.061104,state_district
+Tamil Nadu,Viluppuram,12.1166967,79.5989236,state_district
+Tamil Nadu,Virudhunagar,9.4926289,77.8631831,state_district
+Telangana,Adilabad,19.5457038,78.6086759,state_district
+Telangana,Bhadradri Kothagudem,17.7166633,80.5712609,state_district
+Telangana,Hyderabad,17.388786,78.4610647,state_district
+Telangana,Jagitial,18.7908955,78.9118341,amenity
+Telangana,Jangoan,17.7557919,79.1323896,county
+Telangana,Jayashankar Bhupalpally,17.8495919,79.1151663,state fallback
+Telangana,Jogulamba Gadwal,16.0999202,77.7341584,state_district
+Telangana,Kamareddy,18.316551,78.0539381,state_district
+Telangana,Karim Nagar,17.1529018,79.6866589,amenity
+Telangana,Khammam,17.1729189,80.4057537,state_district
+Telangana,Komaram Bheem,19.3338189,79.4219793,state_district
+Telangana,Mahabubabad,17.7138983,80.0413425,state_district
+Telangana,Mahbubnagar,16.5,78.25,county
+Telangana,Mancherial,18.9812967,79.5198096,state_district
+Telangana,Medak,17.9375095,78.211745,state_district
+Telangana,Medchal Malkajgiri,17.5349835,78.5246387,state_district
+Telangana,Nagarkurnool,16.4157626,78.6830433,state_district
+Telangana,Nalgonda,16.8579636,79.2174935,state_district
+Telangana,Nirmal,19.091521,78.396609,state_district
+Telangana,Nizamabad,18.7248422,78.1921833,state_district
+Telangana,Peddapalli,18.6206531,79.4950171,state_district
+Telangana,Rajanna Sircilla,18.452116,78.7645584,state_district
+Telangana,Ranga Reddy,17.1333954,78.3970979,state_district
+Telangana,Sangareddy,17.8684342,77.8227189,state_district
+Telangana,Siddipet,18.0055851,78.896113,state_district
+Telangana,Suryapet,17.0800139,79.792533,state_district
+Telangana,Vikarabad,17.2702855,77.745297,state_district
+Telangana,Wanaparthy,16.2852944,77.9864473,state_district
+Telangana,Warangal Rural,17.2456168,80.1068035,amenity
+Telangana,Warangal Urban,18.0014268,79.56954,amenity
+Telangana,Yadadri Bhonagiri,17.4281967,79.090491,state_district
+Tripura,Dhalai,23.8253158,91.9732227,state_district
+Tripura,Gomati,23.4278179,91.6149726,state_district
+Tripura,Khowai,23.9563913,91.642107,state_district
+Tripura,North Tripura,24.0921476,92.2451214,state_district
+Tripura,Sipahijala,23.5307446,91.3015654,state_district
+Tripura,South Tripura,23.1708278,91.638817,state_district
+Tripura,Unakoti,24.1909849,92.0460483,state_district
+Tripura,West Tripura,23.9153329,91.3879341,state_district
+Uttar Pradesh,Agra,27.0755504,77.8753832,state_district
+Uttar Pradesh,Aligarh,27.8761073,78.1358153,state_district
+Uttar Pradesh,Allahabad,25.426241,81.9101905,office
+Uttar Pradesh,Ambedkar Nagar,26.4045941,82.6065154,state_district
+Uttar Pradesh,Auraiya,26.6558215,79.5160757,state_district
+Uttar Pradesh,Azamgarh,26.023639,83.0293105,state_district
+Uttar Pradesh,Bagpat,28.9672601,77.6647822,place
+Uttar Pradesh,Bahraich,27.7343823,81.47654,state_district
+Uttar Pradesh,Ballia,25.8749595,84.1210329,state_district
+Uttar Pradesh,Balrampur,27.4476988,82.3956245,state_district
+Uttar Pradesh,Banda,25.4438537,80.5595237,state_district
+Uttar Pradesh,Barabanki,26.9421406,81.3856087,state_district
+Uttar Pradesh,Bareilly,28.4582345,79.4047452,state_district
+Uttar Pradesh,Basti,26.8387083,82.5350919,state_district
+Uttar Pradesh,Bijnor,29.4074203,78.4821406,state_district
+Uttar Pradesh,Budaun,28.116667,78.983333,county
+Uttar Pradesh,Bulandshahar,28.5242541,77.5995188,highway
+Uttar Pradesh,C S M Nagar,25.4691709,81.8253916,tertiary
+Uttar Pradesh,Chandauli,25.125695,83.2494601,state_district
+Uttar Pradesh,Chitrakoot,25.217139,81.1045927,state_district
+Uttar Pradesh,Deoria,26.4239911,83.7638578,state_district
+Uttar Pradesh,Etah,27.5550357,78.5992221,state_district
+Uttar Pradesh,Etawah,26.7155629,79.0917098,state_district
+Uttar Pradesh,Faizabad,26.75,82.0,county
+Uttar Pradesh,Farrukhabad,27.4362003,79.4894778,state_district
+Uttar Pradesh,Fatehpur,25.8348023,80.9154547,state_district
+Uttar Pradesh,Firozabad,27.1941954,78.4604956,state_district
+Uttar Pradesh,Gautam Buddha Nagar,28.368716,77.5970121,state_district
+Uttar Pradesh,Ghaziabad,28.7749966,77.4586967,state_district
+Uttar Pradesh,Ghazipur,25.6034863,83.5075888,state_district
+Uttar Pradesh,Gonda,27.1103723,81.9238906,state_district
+Uttar Pradesh,Gorakhpur,26.6677977,83.3642334,state_district
+Uttar Pradesh,Hamirpur,25.75,80.0,county
+Uttar Pradesh,Hapur,28.7166767,77.890433,state_district
+Uttar Pradesh,Hardoi,27.3369978,80.0998232,state_district
+Uttar Pradesh,Hathras,27.5724324,78.1116209,state_district
+Uttar Pradesh,Jalaun,26.1048633,79.3919136,state_district
+Uttar Pradesh,Jaunpur,25.7967065,82.4888992,state_district
+Uttar Pradesh,Jhansi,25.529855,78.6527802,state_district
+Uttar Pradesh,Jyotiba Phule Nagar,28.8650459,78.4696233,amenity
+Uttar Pradesh,Kannauj,26.9986675,79.6927946,state_district
+Uttar Pradesh,Kanpur Dehat,26.4585639,79.8548052,state_district
+Uttar Pradesh,Kanpur Nagar,26.4410107,80.2652803,state_district
+Uttar Pradesh,Kashi Ram Nagar,27.7888527,78.8229701,state_district
+Uttar Pradesh,Kaushambi,25.5342456,81.4493567,state_district
+Uttar Pradesh,Kushinagar,26.9242612,83.8324465,state_district
+Uttar Pradesh,Lakhimpur Kheri,28.1834229,80.7131272,state_district
+Uttar Pradesh,Lalitpur,24.6999688,78.51862,state_district
+Uttar Pradesh,Lucknow,26.8312463,80.9174154,state_district
+Uttar Pradesh,Maharajganj,27.1436733,83.5395965,amenity
+Uttar Pradesh,Mahoba,25.3615938,79.706011,state_district
+Uttar Pradesh,Mainpuri,27.2093072,79.0625369,state_district
+Uttar Pradesh,Mathura,27.633333,77.583333,county
+Uttar Pradesh,Maunathbhanjan,26.0390905,83.4985846,state_district
+Uttar Pradesh,Meerut,29.0018557,77.7679671,state_district
+Uttar Pradesh,Mirzapur,24.9316896,82.6280163,state_district
+Uttar Pradesh,Moradabad,28.8796553,78.8095335,state_district
+Uttar Pradesh,Muzaffarnagar,29.4496979,77.7429333,state_district
+Uttar Pradesh,Pilibhit,28.4947158,80.1076122,state_district
+Uttar Pradesh,Pratapgarh,25.75,81.75,county
+Uttar Pradesh,Rae Bareli,26.25,81.25,county
+Uttar Pradesh,Rampur,28.7934728,79.1845806,state_district
+Uttar Pradesh,Saharanpur,29.9856799,77.5040646,state_district
+Uttar Pradesh,Sambhal,28.4271928,78.5564546,state_district
+Uttar Pradesh,Sant Kabir Nagar,26.755082,83.0398545,state_district
+Uttar Pradesh,Sant Ravidas Nagar,25.3574077,82.5002953,state_district
+Uttar Pradesh,Shahjahanpur,27.9128583,79.7476254,state_district
+Uttar Pradesh,Shamli,29.4811508,77.2901344,state_district
+Uttar Pradesh,Shrawasti,27.5083429,82.0263569,village
+Uttar Pradesh,Siddharth Nagar,27.2752892,83.0675485,amenity
+Uttar Pradesh,Sitapur,27.5026748,80.8335139,state_district
+Uttar Pradesh,Sonbhadra,24.4148159,83.0637517,state_district
+Uttar Pradesh,Sultanpur,26.2604732,82.2380532,state_district
+Uttar Pradesh,Unnav,26.5673264,80.6198193,state_district
+Uttar Pradesh,Varanasi,25.3719338,82.9414272,state_district
+Uttarakhand,Almora,29.702651,79.4326318,state_district
+Uttarakhand,Bageshwar,30.0087902,79.9280183,state_district
+Uttarakhand,Chamoli,30.4985956,79.6190537,state_district
+Uttarakhand,Champawat,29.235032,80.1023068,state_district
+Uttarakhand,Dehradun,30.4998157,77.8625457,state_district
+Uttarakhand,Garhwal,30.25,79.333333,county
+Uttarakhand,Hardwar,29.9448498,78.1527634,information
+Uttarakhand,Nainital,29.294995,79.4162511,state_district
+Uttarakhand,Pithoragarh,30.1264975,80.4816989,state_district
+Uttarakhand,Rudraprayag,30.4915835,79.0366067,state_district
+Uttarakhand,Tehri Garhwal,30.4658181,78.4837349,state_district
+Uttarakhand,Udham Singh Nagar,29.0478314,79.4326164,state_district
+Uttarakhand,Uttarkashi,30.9635733,78.6362521,state_district
+West Bengal,Alipurduar,26.6288169,89.4537824,state_district
+West Bengal,Bankura,23.132377,87.2081925,state_district
+West Bengal,Birbhum,24.0621532,87.6982823,state_district
+West Bengal,Dakshin Dinajpur,25.385807,88.5063362,state_district
+West Bengal,Darjiling,26.75,88.25,county
+West Bengal,Haora,22.75,88.25,county
+West Bengal,Hugli,22.7483803,88.7425195,county
+West Bengal,Jalpaiguri,26.6262805,88.7334485,state_district
+West Bengal,Jhargram,22.332417,86.9936688,state_district
+West Bengal,Kalimpong,27.027877,88.647194,state_district
+West Bengal,Koch Bihar,26.25,89.5,county
+West Bengal,Kolkata,22.5354262,88.3633146,state_district
+West Bengal,Maldah,25.0977098,88.1261713,state_district
+West Bengal,Murshidabad,24.2904032,88.366432,state_district
+West Bengal,Nadia,23.4847374,88.5567067,state_district
+West Bengal,North Twenty Four Parganas,22.6926815,88.6625795,state_district
+West Bengal,Paschim Barddhaman,23.6461884,87.1587969,state_district
+West Bengal,Paschim Medinipur,22.3600119,87.4111505,state_district
+West Bengal,Purba Barddhaman,23.2203748,88.3647991,amenity
+West Bengal,Purba Medinipur,22.0648451,87.8377586,state_district
+West Bengal,Puruliya,23.333333,86.416667,county
+West Bengal,South Twenty Four Parganas,22.1776733,88.5307853,state_district
+West Bengal,Uttar Dinajpur,25.8721428,87.961986,state_district

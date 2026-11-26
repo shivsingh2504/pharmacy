@@ -1,0 +1,7 @@
+hmis_real_data/data/raw/
+.venv/
+__pycache__/
+.amp/in/
+hmis_real_data/data/processed/
+/models/
+/models/

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8f8">
+  <title>PharmaFlow — Stockout Forecasting</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="PharmaFlow home">
+      <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 5h10v8h8v10h-8v8H11v-8H3V13h8z" transform="translate(0 -2) scale(.92)"/><path class="brand-cut" d="M9 16h14M16 9v14"/></svg></span>
+      <span><b>pharmaflow</b><small>SUPPLY INTELLIGENCE</small></span>
+    </a>
+    <nav class="top-nav" aria-label="Primary navigation"><a class="active" href="#overview">Overview</a><a href="#pipeline">Pipeline</a><a href="#forecasts">Forecasts</a><a href="#reorders">Reorder plan</a><a href="methodology.html">Methodology</a></nav>
+    <div class="top-meta"><span class="dataset-pill"><i></i> 2022–2026 RECORDS</span><span class="asof">AS OF <b>15 OCT 2026</b></span><a class="avatar" id="about-button" href="methodology.html" aria-label="About this project">?</a></div>
+  </header>
+
+  <main id="top">
+    <section class="intro" id="overview">
+      <div>
+        <div class="eyebrow"><span class="pulse-dot"></span> INDIA · PHARMACY NETWORK · 2026 OUTLOOK</div>
+        <h1>Keep essential medicine<br><em>within reach.</em></h1>
+        <p class="intro-copy">A nightly view of what may run low, where it could happen, and when each store should reorder.</p>
+      </div>
+      <div class="intro-side"><span class="date-label">CURRENT DATA WINDOW</span><strong>01 Jan 2022 <span>→</span> 15 Oct 2026</strong><span class="intro-note">30 pharmacies <b>·</b> 15 states <b>·</b> 35 essential medicines</span></div>
+    </section>
+
+    <section class="kpi-row" aria-label="Project summary">
+      <article class="kpi-card kpi-alert"><div class="kpi-top"><span>OUT WITHIN 7 DAYS</span><span class="kpi-icon coral">!</span></div><strong id="kpi-out">—</strong><small>of 1,050 pharmacy · medicine pairs</small><div class="kpi-bottom"><span class="tiny-dot coral-bg"></span> 16–22 Oct 2026 <b>›</b></div></article>
+      <article class="kpi-card"><div class="kpi-top"><span>AT RISK</span><span class="kpi-icon amber">◌</span></div><strong id="kpi-risk">—</strong><small>additional pairs to review</small><div class="kpi-bottom"><span class="tiny-dot amber-bg"></span> 7-day risk window <b>›</b></div></article>
+      <article class="kpi-card"><div class="kpi-top"><span>DEMAND FORECAST</span><span class="kpi-icon blue">⌁</span></div><strong id="kpi-wape">—</strong><small>ensemble accuracy · 525 series</small><div class="kpi-bottom"><span class="tiny-dot blue-bg"></span> Oct–Dec 2026 <b>›</b></div></article>
+      <article class="kpi-card"><div class="kpi-top"><span>REORDER VALUE</span><span class="kpi-icon green">₹</span></div><strong id="kpi-value">—</strong><small>illustrative unit costs</small><div class="kpi-bottom"><span class="tiny-dot green-bg"></span> through 31 Dec <b>›</b></div></article>
+    </section>
+
+    <section class="section-block" id="pipeline">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE FORECASTING SYSTEM</div><h2>Follow the signal</h2><p>Trace daily data through the model to a store-level reorder decision.</p></div>
+        <div class="section-badge"><span class="badge-mark">↗</span><span><b>End-to-end flow</b><small>Hover a source to trace its path</small></span></div>
+      </div>
+
+      <div class="pipeline-shell" id="pipeline-shell">
+        <svg class="ribbon-layer" id="ribbon-layer" aria-hidden="true"></svg>
+        <section class="pipeline-stage input-stage" aria-labelledby="input-stage-title">
+          <div class="stage-heading"><div><span class="stage-number">01</span><h3 id="input-stage-title" data-inspect="inputs">Inputs</h3></div><button class="icon-button inspect-button" data-inspect="inputs" aria-label="Inspect input data"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4 4"/></svg></button></div>
+          <p class="stage-caption">Sales, stock, season and location</p>
+          <div class="input-list" id="input-list"></div>
+          <div class="source-footnote"><span class="tiny-dot blue-bg"></span><span>2022–2026 sales and stock records</span></div>
+        </section>
+
+        <section class="pipeline-stage core-stage" aria-labelledby="core-stage-title">
+          <div class="card-stack stack-back-two"></div><div class="card-stack stack-back-one"></div>
+          <article class="process-card">
+            <div class="module-topline"><span class="module-label" id="module-counter">MODULE 1 OF 5</span><div class="pager pager-top"><button class="pager-btn" data-step="-1" aria-label="Previous module">‹</button><button class="pager-btn" data-step="1" aria-label="Next module">›</button></div></div>
+            <div class="module-title-row"><div><h3 id="core-stage-title">Preparing the signal</h3><p id="module-description"></p></div><button class="small-inspect inspect-button" data-inspect="module" aria-label="Inspect current module">↗</button></div>
+            <div class="component-strip" id="component-strip"></div>
+            <div class="matrix-heading"><span id="matrix-title">State × medicine risk map</span><span class="matrix-legend"><i></i> stronger signal</span></div>
+            <div class="matrix-wrap"><svg id="risk-matrix" role="img" aria-label="Interactive state by medicine risk matrix"></svg><div class="matrix-tooltip" id="matrix-tooltip" role="status"></div></div>
+            <div class="module-statline"><span id="module-stat-label">DAILY ROWS</span><b id="module-stat-value">1.84M</b><span id="module-stat-note">across 30 stores</span></div>
+            <div class="pager pager-bottom"><button class="pager-btn" data-step="-1" aria-label="Previous module">‹</button><span id="pager-caption">Data → decision</span><button class="pager-btn" data-step="1" aria-label="Next module">›</button></div>
+          </article>
+        </section>
+
+        <section class="pipeline-stage output-stage" aria-labelledby="output-stage-title">
+          <div class="stage-heading"><div><span class="stage-number">03</span><h3 id="output-stage-title" data-inspect="outputs">Store action</h3></div><button class="icon-button inspect-button" data-inspect="outputs" aria-label="Inspect model outputs"><span>i</span></button></div>
+          <p class="stage-caption" id="output-stage-caption">Ranked medicines · next 7 days</p>
+          <div class="output-list" id="output-list"></div>
+          <button class="text-link" id="jump-to-table">Open pharmacy-level list <span>↗</span></button>
+        </section>
+      </div>
+      <div class="flow-legend"><span><i class="legend-line blue-line"></i> Demand signal</span><span><i class="legend-line coral-line"></i> Inventory & supply</span><span><i class="legend-line green-line"></i> Season & location</span><span class="legend-hint">Click any node for details</span></div>
+    </section>
+
+    <section class="insight-grid" id="forecasts">
+      <article class="panel chart-panel">
+        <div class="panel-heading"><div><div class="eyebrow">DEMAND OUTLOOK</div><h2>Seasonality, ahead</h2><p>Monthly demand by medicine across all 15 states.</p></div><label class="select-wrap"><span>MEDICINE</span><select id="medicine-select" aria-label="Select medicine"></select></label></div>
+        <div class="chart-legend"><span><i class="legend-line actual-line"></i> Actual monthly demand</span><span><i class="legend-line forecast-line"></i> Forecast</span><span><i class="interval-swatch"></i> SARIMA 80% interval</span></div>
+        <svg id="demand-chart" class="demand-chart" role="img" aria-label="Monthly demand and forecast line chart"></svg>
+        <div class="chart-foot"><span><i class="tiny-dot blue-bg"></i> Complete historical months through Sep 2026</span><span>Oct–Dec are forecasts</span></div>
+      </article>
+
+      <article class="panel model-panel">
+        <div class="panel-heading"><div><div class="eyebrow">MODEL CHECK</div><h2>Tested against baselines</h2><p>Held-out dates: Jul–8 Oct 2026 · 105k rows.</p></div><button class="icon-button inspect-button" data-inspect="metrics" aria-label="Inspect evaluation metrics"><span>i</span></button></div>
+        <div class="metric-head"><span>MODEL</span><span>PR-AUC</span></div>
+        <div id="model-bars" class="model-bars"></div>
+        <div class="model-foot"><div><b id="model-f1">—</b><span>F1 score</span></div><div><b id="model-recall">—</b><span>Cost-threshold recall</span></div><div><b id="model-cost">—</b><span>Cost vs cover rule</span></div></div>
+        <a class="report-link" href="methodology.html#evaluation">Evaluation methodology <span>↗</span></a>
+      </article>
+    </section>
+
+    <section class="section-block reorder-section" id="reorders">
+      <div class="section-heading compact-heading"><div><div class="eyebrow">PHARMACY ACTION LIST</div><h2>Where to look first</h2><p>Filter the nightly scores by state, medicine, or alert status.</p></div><div class="updated-chip"><span class="tiny-dot green-bg"></span> Snapshot · 15 Oct 2026</div></div>
+      <div class="panel table-panel">
+        <div class="table-toolbar"><label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4 4"/></svg><input id="search-input" type="search" placeholder="Search a medicine, pharmacy or city" autocomplete="off"></label><label class="filter-wrap"><span>STATE</span><select id="state-filter"><option value="">All states</option></select></label><label class="filter-wrap"><span>STATUS</span><select id="status-filter"><option value="">All statuses</option><option value="out">Out within 7 days</option><option value="risk">At risk</option><option value="runout">Will run out by Dec 31</option><option value="stock">In stock through 2026</option></select></label><span class="result-count" id="result-count"></span></div>
+        <div class="table-scroll"><table><thead><tr><th>MEDICINE</th><th>PHARMACY / CITY</th><th>STATE</th><th>FORECAST</th><th>RUN-OUT</th><th>ORDER BY</th><th>UNITS</th><th>RISK</th></tr></thead><tbody id="prediction-rows"></tbody></table></div>
+        <div class="table-footer"><span>Showing up to 50 pharmacy-medicine pairs · sort prioritizes urgent alerts</span><a href="data/predictions_2026.csv" download>Download full CSV <span>↓</span></a></div>
+      </div>
+    </section>
+
+    <footer class="footer"><div class="brand footer-brand"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 5h10v8h8v10h-8v8H11v-8H3V13h8z" transform="translate(0 -2) scale(.92)"/><path class="brand-cut" d="M9 16h14M16 9v14"/></svg></span><span><b>pharmaflow</b><small>SUPPLY INTELLIGENCE</small></span></div><p>India pharmacy forecasting · 30 pharmacies across 15 states · 2022–2026</p><a href="methodology.html">Methodology ↗</a></footer>
+  </main>
+
+  <aside class="drawer" id="detail-drawer" aria-hidden="true"><button class="drawer-scrim" id="drawer-scrim" aria-label="Close details"></button><section class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title"><div class="drawer-top"><span class="eyebrow">INSPECT DETAILS</span><button class="drawer-close" id="drawer-close" aria-label="Close details">×</button></div><h2 id="drawer-title">Details</h2><div id="drawer-content"></div></section></aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>

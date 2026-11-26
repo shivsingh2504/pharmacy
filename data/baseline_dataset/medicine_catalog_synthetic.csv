@@ -1,0 +1,26 @@
+medicine_id,generic_name,strength,dosage_form,therapy_group,demand_profile,base_units_per_store_day,supplier_base_lead_days,typical_order_pack_units,illustrative_unit_cost_inr
+MED001,Paracetamol,500 mg,tablet,fever/pain,acute,9.0,3,120,5.0
+MED002,Paracetamol,650 mg,tablet,fever/pain,acute,8.0,3,120,6.0
+MED003,Cetirizine,10 mg,tablet,allergy,seasonal,4.0,3,90,3.0
+MED004,ORS,WHO low-osmolarity,sachet,rehydration,seasonal,3.0,4,100,18.0
+MED005,Pantoprazole,40 mg,tablet,gastrointestinal,chronic,7.0,4,100,8.0
+MED006,Metformin,500 mg,tablet,diabetes,chronic,7.0,4,100,4.0
+MED007,Metformin,500 mg,SR tablet,diabetes,chronic,5.0,4,90,7.0
+MED008,Amlodipine,5 mg,tablet,hypertension,chronic,5.0,4,90,4.0
+MED009,Telmisartan,40 mg,tablet,hypertension,chronic,5.0,5,90,8.0
+MED010,Atorvastatin,10 mg,tablet,cardiovascular risk,chronic,4.0,5,90,6.0
+MED011,Levothyroxine,50 mcg,tablet,thyroid,chronic,4.0,5,90,3.0
+MED012,Iron + Folic Acid,100 mg + 0.5 mg,tablet,nutrition,steady,3.0,5,80,2.0
+MED013,Albendazole,400 mg,tablet,antiparasitic,campaign,1.1,6,50,5.0
+MED014,Amoxicillin,500 mg,capsule,antibiotic,acute,2.4,4,70,9.0
+MED015,Amoxicillin + Clavulanic Acid,625 mg,tablet,antibiotic,acute,2.0,5,65,18.0
+MED016,Azithromycin,500 mg,tablet,antibiotic,acute,1.6,5,60,12.0
+MED017,Cefixime,200 mg,tablet,antibiotic,acute,1.5,5,60,12.0
+MED018,Diclofenac,50 mg,tablet,pain/inflammation,steady,2.5,4,70,4.0
+MED019,Domperidone,10 mg,tablet,gastrointestinal,steady,2.8,4,75,4.0
+MED020,Salbutamol,100 mcg,inhaler,respiratory,seasonal,1.0,6,45,90.0
+MED021,Budesonide + Formoterol,200/6 mcg,inhaler,respiratory,seasonal,0.7,7,40,180.0
+MED022,Insulin human,100 IU/ml,vial,diabetes,chronic,0.8,5,35,130.0
+MED023,Vitamin D3,60000 IU,capsule,supplement,steady,2.0,4,60,12.0
+MED024,Ondansetron,4 mg,tablet,antiemetic,steady,1.8,4,60,4.0
+MED025,Amoxicillin,250 mg/5 ml,oral suspension,antibiotic,seasonal,1.1,5,45,35.0

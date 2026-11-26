@@ -1,0 +1,36 @@
+medicine_id,medicine,pharmacies_out_within_7d,pharmacies_at_risk_7d,pharmacies_reorder_now,units_to_order,order_value_inr,demand_to_31_dec,dec_2026_demand_forecast,dec_2026_vs_dec_2025_pct
+MED009,Telmisartan 40 mg tablet,5,4,0,14220,113760.0,15657.9,6572.6,2.7
+MED017,Cefixime 200 mg tablet,4,0,0,4560,54720.0,5060.9,2018.9,2.1
+MED025,Amoxicillin 250 mg/5 ml oral suspension,3,2,0,3645,127575.0,3723.4,1688.0,-10.5
+MED028,Glimepiride 1 mg tablet,3,2,0,8820,35280.0,9468.4,3951.0,1.0
+MED026,Ibuprofen 400 mg tablet,3,0,0,9360,28080.0,9491.7,3747.8,3.7
+MED002,Paracetamol 650 mg tablet,2,2,0,24720,148320.0,27402.6,11369.2,-2.1
+MED020,Salbutamol 100 mcg inhaler,2,2,0,3735,336150.0,3839.7,1724.6,-8.2
+MED008,Amlodipine 5 mg tablet,2,1,0,14580,58320.0,15590.8,6485.3,4.2
+MED010,Atorvastatin 10 mg tablet,2,1,0,11790,70740.0,12653.1,5191.5,1.6
+MED013,Albendazole 400 mg tablet,2,1,0,3000,15000.0,3202.9,1324.8,1.8
+MED014,Amoxicillin 500 mg capsule,2,1,0,8190,73710.0,8227.2,3526.2,-5.2
+MED004,ORS WHO low-osmolarity sachet,2,0,0,8900,160200.0,9166.4,3714.1,0.9
+MED029,Losartan 50 mg tablet,2,0,0,9270,46350.0,9739.6,4039.6,2.3
+MED005,Pantoprazole 40 mg tablet,1,5,0,18400,147200.0,19652.7,8029.4,0.1
+MED016,Azithromycin 500 mg tablet,1,4,0,5340,64080.0,5677.7,2547.7,-4.7
+MED007,Metformin 500 mg SR tablet,1,2,0,14400,100800.0,15276.1,6258.4,2.8
+MED015,Amoxicillin + Clavulanic Acid 625 mg tablet,1,2,0,6760,121680.0,6967.6,3002.9,-3.8
+MED012,Iron + Folic Acid 100 mg + 0.5 mg tablet,1,1,0,8080,16160.0,8467.9,3478.3,-2.9
+MED022,Insulin human 100 IU/ml vial,1,1,0,2240,291200.0,2268.3,949.1,6.6
+MED031,Metronidazole 400 mg tablet,1,1,0,5880,11760.0,5995.8,2417.7,1.3
+MED003,Cetirizine 10 mg tablet,1,0,0,13590,40770.0,14324.7,5901.6,-2.8
+MED019,Domperidone 10 mg tablet,1,0,0,7875,31500.0,8108.2,3323.8,1.2
+MED030,Zinc sulphate 20 mg dispersible tablet,1,0,0,4620,9240.0,4828.5,1945.2,-0.3
+MED033,Doxycycline 100 mg capsule,1,0,0,3050,12200.0,3448.8,1366.5,-0.2
+MED011,Levothyroxine 50 mcg tablet,0,2,0,11970,35910.0,12282.1,5129.7,-1.0
+MED018,Diclofenac 50 mg tablet,0,2,0,7210,28840.0,7193.0,2980.2,-3.8
+MED006,Metformin 500 mg tablet,0,1,0,21700,86800.0,23041.5,9644.9,2.4
+MED001,Paracetamol 500 mg tablet,0,0,0,30360,151800.0,32545.9,13783.8,-2.4
+MED021,Budesonide + Formoterol 200/6 mcg inhaler,0,0,0,2480,446400.0,2541.0,1116.4,-7.0
+MED023,Vitamin D3 60000 IU capsule,0,0,0,5880,70560.0,6093.0,2567.0,-3.7
+MED024,Ondansetron 4 mg tablet,0,0,0,5400,21600.0,5392.9,2202.6,1.4
+MED027,Montelukast 10 mg tablet,0,0,0,7140,71400.0,7426.9,3280.6,-6.4
+MED032,Ciprofloxacin 500 mg tablet,0,0,0,4440,22200.0,4743.2,1902.3,2.5
+MED034,Chloroquine 250 mg tablet,0,0,0,1400,4200.0,1736.5,627.7,-1.6
+MED035,Artemether + Lumefantrine 80/480 mg tablet,0,0,0,1170,46800.0,1372.8,485.3,-0.3

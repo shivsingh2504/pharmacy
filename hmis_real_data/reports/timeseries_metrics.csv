@@ -1,0 +1,9 @@
+,WAPE,MAE (units),Median abs. % error (non-zero months)
+Gradient boosting (global),0.8751,110850.513,0.8223
+"SARIMA (1,0,0)(1,0,0)12",0.9267,117391.9473,0.8942
+ARIMA (AR order by AIC),1.0871,137712.7319,0.8829
+Naive (last month),1.0903,138114.7525,0.834
+Moving average (3 months),1.0972,138985.0449,0.8061
+Croston SBA,1.1511,145816.1911,0.8228
+Holt (damped trend),1.2388,156919.4704,0.9311
+Seasonal naive,1.4718,186436.0987,0.9839

@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "seed": 20261121,
+  "start": "2022-01-01",
+  "end": "2026-10-15",
+  "rows": 1836450,
+  "pharmacies": 30,
+  "states": 15,
+  "medicines": 35,
+  "stockout_today_rate": 0.0235,
+  "stockout_next_7d_rate": 0.0678,
+  "lost_sales_share": 0.0302
+}

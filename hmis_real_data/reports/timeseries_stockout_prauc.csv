@@ -1,0 +1,10 @@
+,PR-AUC
+"Stockout classifier (gradient boosting, src/baseline.py)",0.1714
+Demand forecast vs stock: Croston SBA,0.1059
+Demand forecast vs stock: Moving average (3 months),0.093
+Demand forecast vs stock: Seasonal naive,0.0758
+Demand forecast vs stock: Naive (last month),0.0725
+Demand forecast vs stock: ARIMA (AR order by AIC),0.0716
+Demand forecast vs stock: Holt (damped trend),0.0698
+Demand forecast vs stock: Gradient boosting (global),0.0689
+"Demand forecast vs stock: SARIMA (1,0,0)(1,0,0)12",0.0676

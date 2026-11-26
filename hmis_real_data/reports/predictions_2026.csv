@@ -1,0 +1,132 @@
+state,medicine,share_out_of_stock_2026,low_80,high_80,units_2026,peak_demand_month_2026,risk_2026,prediction_2026
+Andhra Pradesh,ORS,0.129,0.0,0.311,657082.0,April,Low,Usually in stock
+Assam,Vitamin A syrup,0.449,0.116,0.783,,August (India pattern),High,LIKELY TO RUN LOW
+Assam,Albendazole 400 mg,0.384,0.063,0.706,1322728.0,February,High,LIKELY TO RUN LOW
+Assam,IFA syrup (paediatric),0.226,0.0,0.457,207504.0,November,Medium,May run low
+Assam,IFA tablets (adult),0.19,0.0,0.47,26563450.0,October,Medium,May run low
+Assam,IFA tablets (junior),0.158,0.0,0.403,4968806.0,March,Medium,May run low
+Assam,Paediatric antibiotics,0.092,0.0,0.196,218719.0,September,Low,Usually in stock
+Assam,Zinc 20 mg,0.091,0.0,0.292,3153099.0,May,Low,Usually in stock
+Assam,ORS,0.071,0.008,0.133,4376499.0,May,Low,Usually in stock
+Assam,Fluconazole tablets,0.064,0.0,0.23,1059551.0,November,Low,Usually in stock
+Assam,Calcium tablets,0.046,0.0,0.216,8434782.0,March,Low,Usually in stock
+Assam,IFA tablets (adolescent),0.036,0.0,0.172,,July (India pattern),Low,Usually in stock
+Bihar,Fluconazole tablets,0.364,0.186,0.542,111290.0,July,High,LIKELY TO RUN LOW
+Bihar,Calcium tablets,0.262,0.0,0.536,4765977.0,February,Medium,May run low
+Bihar,Paediatric antibiotics,0.244,0.034,0.455,,September (India pattern),Medium,May run low
+Bihar,IFA syrup (paediatric),0.226,0.0,0.568,,September (India pattern),Medium,May run low
+Bihar,IFA tablets (junior),0.225,0.0,0.52,,February (India pattern),Medium,May run low
+Bihar,Albendazole 400 mg,0.222,0.0,0.493,,August (India pattern),Medium,May run low
+Bihar,IFA tablets (adolescent),0.154,0.0,0.447,,July (India pattern),Medium,May run low
+Bihar,IFA tablets (adult),0.132,0.005,0.259,14786478.0,April,Low,Usually in stock
+Bihar,Zinc 20 mg,0.105,0.007,0.203,,June (India pattern),Low,Usually in stock
+Bihar,ORS,0.046,0.0,0.171,726178.0,June,Low,Usually in stock
+Chhattisgarh,ORS,0.096,0.0,0.45,,June (India pattern),Low,Usually in stock
+Delhi,Vitamin A syrup,0.99,0.347,1.0,,August (India pattern),High,LIKELY TO RUN LOW
+Delhi,ORS,0.074,0.0,0.268,35220.0,May,Low,Usually in stock
+Gujarat,IFA tablets (junior),0.658,0.211,1.0,,February (India pattern),High,LIKELY TO RUN LOW
+Gujarat,Vitamin A syrup,0.458,0.273,0.643,,August (India pattern),High,LIKELY TO RUN LOW
+Gujarat,IFA tablets (adult),0.444,0.222,0.667,71880168.0,October,High,LIKELY TO RUN LOW
+Gujarat,Calcium tablets,0.427,0.23,0.624,36517147.0,January,High,LIKELY TO RUN LOW
+Gujarat,IFA tablets (adolescent),0.417,0.26,0.575,23265940.0,May,High,LIKELY TO RUN LOW
+Gujarat,IFA syrup (paediatric),0.378,0.23,0.526,438870.0,October,High,LIKELY TO RUN LOW
+Gujarat,Zinc 20 mg,0.346,0.213,0.479,15873937.0,January,High,LIKELY TO RUN LOW
+Gujarat,Fluconazole tablets,0.332,0.205,0.46,1020907.0,August,High,LIKELY TO RUN LOW
+Gujarat,Albendazole 400 mg,0.29,0.139,0.44,7136568.0,February,Medium,May run low
+Gujarat,Paediatric antibiotics,0.259,0.181,0.338,1659582.0,December,Medium,May run low
+Gujarat,ORS,0.171,0.096,0.245,4965899.0,March,Medium,May run low
+Himachal Pradesh,IFA syrup (paediatric),0.46,0.111,0.81,,September (India pattern),High,LIKELY TO RUN LOW
+Himachal Pradesh,Zinc 20 mg,0.457,0.172,0.742,,June (India pattern),High,LIKELY TO RUN LOW
+Himachal Pradesh,Fluconazole tablets,0.273,0.0,0.677,,August (India pattern),Medium,May run low
+Himachal Pradesh,Vitamin A syrup,0.27,0.024,0.517,,August (India pattern),Medium,May run low
+Himachal Pradesh,Albendazole 400 mg,0.179,0.062,0.296,77202.0,October,Medium,May run low
+Himachal Pradesh,Calcium tablets,0.157,0.001,0.314,,February (India pattern),Medium,May run low
+Himachal Pradesh,ORS,0.155,0.0,0.33,406439.0,June,Medium,May run low
+Himachal Pradesh,IFA tablets (adult),0.12,0.0,0.285,9835359.0,November,Low,Usually in stock
+India,Vitamin A syrup,0.249,0.192,0.306,2565581.0,August,Medium,May run low
+India,IFA tablets (junior),0.242,0.184,0.301,217361223.0,February,Medium,May run low
+India,IFA syrup (paediatric),0.229,0.174,0.284,11541856.0,September,Medium,May run low
+India,IFA tablets (adolescent),0.228,0.159,0.298,381243421.0,July,Medium,May run low
+India,Fluconazole tablets,0.203,0.133,0.273,7822294.0,August,Medium,May run low
+India,IFA tablets (adult),0.191,0.161,0.222,738529976.0,October,Medium,May run low
+India,Calcium tablets,0.179,0.138,0.221,337132176.0,February,Medium,May run low
+India,Zinc 20 mg,0.179,0.129,0.229,92128966.0,June,Medium,May run low
+India,Albendazole 400 mg,0.173,0.122,0.223,80276454.0,August,Medium,May run low
+India,Paediatric antibiotics,0.161,0.102,0.22,9258311.0,September,Medium,May run low
+India,ORS,0.131,0.098,0.164,62433622.0,June,Low,Usually in stock
+Jharkhand,IFA tablets (adolescent),0.475,0.225,0.725,,July (India pattern),High,LIKELY TO RUN LOW
+Jharkhand,IFA syrup (paediatric),0.448,0.077,0.82,,September (India pattern),High,LIKELY TO RUN LOW
+Jharkhand,IFA tablets (junior),0.407,0.126,0.688,,February (India pattern),High,LIKELY TO RUN LOW
+Jharkhand,Vitamin A syrup,0.402,0.037,0.767,,August (India pattern),High,LIKELY TO RUN LOW
+Jharkhand,Zinc 20 mg,0.387,0.021,0.754,,June (India pattern),High,LIKELY TO RUN LOW
+Jharkhand,IFA tablets (adult),0.212,0.03,0.394,15130164.0,January,Medium,May run low
+Jharkhand,ORS,0.197,0.0,0.397,,June (India pattern),Medium,May run low
+Jharkhand,Albendazole 400 mg,0.17,0.0,0.414,,August (India pattern),Medium,May run low
+Karnataka,Zinc 20 mg,0.863,0.578,1.0,,June (India pattern),High,LIKELY TO RUN LOW
+Karnataka,ORS,0.853,0.502,1.0,,June (India pattern),High,LIKELY TO RUN LOW
+Karnataka,IFA tablets (adolescent),0.638,0.393,0.884,,July (India pattern),High,LIKELY TO RUN LOW
+Karnataka,Vitamin A syrup,0.505,0.122,0.888,,August (India pattern),High,LIKELY TO RUN LOW
+Karnataka,Albendazole 400 mg,0.34,0.173,0.507,,August (India pattern),High,LIKELY TO RUN LOW
+Kerala,IFA tablets (adult),0.443,0.09,0.796,,October (India pattern),High,LIKELY TO RUN LOW
+Kerala,Vitamin A syrup,0.31,0.0,0.625,,August (India pattern),High,LIKELY TO RUN LOW
+Kerala,Calcium tablets,0.156,0.0,0.326,,February (India pattern),Medium,May run low
+Madhya Pradesh,Fluconazole tablets,0.092,0.041,0.142,916064.0,January,Low,Usually in stock
+Madhya Pradesh,Vitamin A syrup,0.058,0.019,0.096,41135.0,December,Low,Usually in stock
+Madhya Pradesh,Paediatric antibiotics,0.051,0.001,0.101,372584.0,June,Low,Usually in stock
+Madhya Pradesh,IFA tablets (junior),0.044,0.009,0.078,39147793.0,February,Low,Usually in stock
+Madhya Pradesh,IFA tablets (adult),0.043,0.0,0.1,68802041.0,May,Low,Usually in stock
+Madhya Pradesh,IFA syrup (paediatric),0.035,0.0,0.08,1395115.0,June,Low,Usually in stock
+Madhya Pradesh,Calcium tablets,0.033,0.0,0.078,14563735.0,November,Low,Usually in stock
+Madhya Pradesh,IFA tablets (adolescent),0.032,0.0,0.086,48879194.0,July,Low,Usually in stock
+Madhya Pradesh,Zinc 20 mg,0.026,0.0,0.063,6712614.0,June,Low,Usually in stock
+Madhya Pradesh,Albendazole 400 mg,0.022,0.0,0.102,2263047.0,July,Low,Usually in stock
+Madhya Pradesh,ORS,0.007,0.0,0.032,5193367.0,June,Low,Usually in stock
+Maharashtra,IFA tablets (adolescent),0.525,0.298,0.752,42636171.0,July,High,LIKELY TO RUN LOW
+Maharashtra,Fluconazole tablets,0.392,0.255,0.529,228842.0,May,High,LIKELY TO RUN LOW
+Maharashtra,Vitamin A syrup,0.321,0.117,0.524,380569.0,April,High,LIKELY TO RUN LOW
+Maharashtra,Albendazole 400 mg,0.238,0.087,0.389,10505041.0,February,Medium,May run low
+Maharashtra,IFA tablets (junior),0.194,0.0,0.406,30336516.0,July,Medium,May run low
+Maharashtra,IFA syrup (paediatric),0.14,0.0,0.311,1326940.0,July,Low,Usually in stock
+Maharashtra,Paediatric antibiotics,0.127,0.0,0.258,733337.0,August,Low,Usually in stock
+Maharashtra,Zinc 20 mg,0.114,0.0,0.267,6039910.0,March,Low,Usually in stock
+Maharashtra,Calcium tablets,0.1,0.0,0.232,57316820.0,February,Low,Usually in stock
+Maharashtra,IFA tablets (adult),0.097,0.037,0.157,114408896.0,October,Low,Usually in stock
+Maharashtra,ORS,0.024,0.0,0.111,11321046.0,May,Low,Usually in stock
+Odisha,IFA tablets (junior),0.245,0.077,0.414,6377062.0,August,Medium,May run low
+Odisha,IFA tablets (adolescent),0.208,0.037,0.379,22507267.0,July,Medium,May run low
+Odisha,IFA syrup (paediatric),0.094,0.034,0.155,1206972.0,April,Low,Usually in stock
+Odisha,Paediatric antibiotics,0.074,0.013,0.136,1147564.0,May,Low,Usually in stock
+Odisha,Fluconazole tablets,0.063,0.0,0.318,1362146.0,July,Low,Usually in stock
+Odisha,Calcium tablets,0.046,0.0,0.184,60634124.0,September,Low,Usually in stock
+Odisha,IFA tablets (adult),0.026,0.0,0.16,135182126.0,August,Low,Usually in stock
+Odisha,Vitamin A syrup,0.003,0.0,0.041,79000.0,February,Low,Usually in stock
+Odisha,ORS,0.003,0.0,0.039,17747895.0,June,Low,Usually in stock
+Odisha,Albendazole 400 mg,0.003,0.0,0.024,13064736.0,January,Low,Usually in stock
+Odisha,Zinc 20 mg,0.0,0.0,0.016,17131752.0,June,Low,Usually in stock
+Tamil Nadu,Vitamin A syrup,0.214,0.122,0.306,716006.0,August,Medium,May run low
+Tamil Nadu,IFA tablets (adult),0.15,0.074,0.227,47467262.0,August,Medium,May run low
+Tamil Nadu,Paediatric antibiotics,0.143,0.076,0.211,3112802.0,April,Low,Usually in stock
+Tamil Nadu,ORS,0.141,0.067,0.215,3360392.0,June,Low,Usually in stock
+Tamil Nadu,IFA tablets (junior),0.135,0.026,0.244,11151012.0,November,Low,Usually in stock
+Tamil Nadu,Zinc 20 mg,0.135,0.0,0.321,3892726.0,October,Low,Usually in stock
+Tamil Nadu,IFA syrup (paediatric),0.127,0.0,0.302,888220.0,July,Low,Usually in stock
+Tamil Nadu,IFA tablets (adolescent),0.127,0.006,0.249,40335535.0,November,Low,Usually in stock
+Tamil Nadu,Fluconazole tablets,0.102,0.05,0.154,283793.0,April,Low,Usually in stock
+Tamil Nadu,Calcium tablets,0.095,0.0,0.197,30735890.0,October,Low,Usually in stock
+Tamil Nadu,Albendazole 400 mg,0.09,0.0,0.224,6750094.0,August,Low,Usually in stock
+Telangana,IFA syrup (paediatric),0.069,0.0,0.182,,September (India pattern),Low,Usually in stock
+Tripura,ORS,0.117,0.0,0.251,506039.0,June,Low,Usually in stock
+Uttar Pradesh,IFA syrup (paediatric),0.313,0.078,0.547,,September (India pattern),High,LIKELY TO RUN LOW
+Uttar Pradesh,Paediatric antibiotics,0.227,0.0,0.473,68614.0,July,Medium,May run low
+Uttar Pradesh,Fluconazole tablets,0.225,0.059,0.39,642919.0,October,Medium,May run low
+Uttar Pradesh,Vitamin A syrup,0.216,0.124,0.307,39530.0,December,Medium,May run low
+Uttar Pradesh,IFA tablets (adult),0.181,0.042,0.32,39077553.0,July,Medium,May run low
+Uttar Pradesh,ORS,0.174,0.064,0.283,1051917.0,July,Medium,May run low
+Uttar Pradesh,IFA tablets (junior),0.173,0.0,0.379,,February (India pattern),Medium,May run low
+Uttar Pradesh,IFA tablets (adolescent),0.138,0.0,0.345,,July (India pattern),Low,Usually in stock
+Uttar Pradesh,Calcium tablets,0.129,0.0,0.333,15209651.0,November,Low,Usually in stock
+Uttar Pradesh,Albendazole 400 mg,0.114,0.0,0.269,826895.0,August,Low,Usually in stock
+Uttar Pradesh,Zinc 20 mg,0.083,0.0,0.267,4605294.0,August,Low,Usually in stock
+Uttarakhand,ORS,0.202,0.038,0.365,109024.0,September,Medium,May run low
+Uttarakhand,Fluconazole tablets,0.133,0.0,0.308,85331.0,January,Low,Usually in stock
+Uttarakhand,Albendazole 400 mg,0.111,0.0,0.264,,August (India pattern),Low,Usually in stock

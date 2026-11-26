@@ -1,0 +1,8 @@
+.git
+.venv
+__pycache__
+/models
+/data
+/reports
+/src
+/hmis_real_data
